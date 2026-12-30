@@ -1,0 +1,50 @@
+/* Fit for the smallest phones, tablets, notched phones and very large monitors.
+   Each rule starts with "html" so it wins over the page styles that load later. */
+
+/* Notches: art runs to the edge of the glass, words and buttons stay clear of it. */
+:root { --z:1;--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--in:max(var(--sl),var(--sr)) }
+html .wr { width:min(1260px,90.8%,100% - 2*var(--in)) }
+html .hi { padding-left:max(4.6%,var(--sl));padding-right:max(4.6%,var(--sr)) }
+html .mo { padding-left:max(5%,var(--sl));padding-right:max(5%,var(--sr));padding-bottom:calc(30px + env(safe-area-inset-bottom,0px)) }
+html .ft0 { padding-bottom:calc(44px + env(safe-area-inset-bottom,0px)) }
+
+@media (max-width:960px) {
+  html .pv { left:max(4.6%,var(--sl)) }
+  html .nt,html .nw { padding-left:max(4.6%,var(--sl));padding-right:max(4.6%,var(--sr)) }
+  html .ct2 { padding-left:max(5%,var(--sl));padding-right:max(5%,var(--sr)) }
+  /* The Lab picture always reaches both edges. */
+  html .ls { width:max(940px,100%);left:max(calc(50% - 658px),min(0px,calc(100% - 940px))) }
+}
+/* Tablets: pictures share a row instead of filling the screen one by one. */
+@media (min-width:621px) and (max-width:960px) {
+  html .ci { aspect-ratio:1.5 }
+  html .hs { grid-template-columns:repeat(2,minmax(0,1fr));gap:28px }
+}
+@media (max-width:760px) {
+  /* The board grows with its words, so nothing touches the frame. */
+  html .pv { left:4%;height:auto;min-height:45%;display:grid }
+  html .bd { position:relative;padding:20px 16px }
+}
+@media (max-width:360px) {
+  html .sd p { font-size:16px }
+  html .g4 .sn,html .g5 .sn,html .g7 .sn { font-size:20px }
+  html .sg { padding:0 4px }
+}
+
+/* Large monitors: words grow with the screen. Below 1800px nothing changes. */
+@media (min-width:1800px) { :root { --z:1.15 } }
+@media (min-width:2200px) { :root { --z:1.35 } }
+@media (min-width:3000px) { :root { --z:1.8 } }
+@media (min-width:3800px) { :root { --z:2.2 } }
+@media (min-width:1800px) {
+  html .wr,html .hi,html .nt>*,html .ct2>*,html .hb0,html .tg { zoom:var(--z) }
+  html .nt { padding-left:max(4.6vw,calc(50vw - 630px*var(--z)));gap:calc(30px*var(--z)) }
+  html .ct2 { gap:calc(26px*var(--z)) }
+  html .pg { --sp:calc(128px*var(--z)) }
+  html .wr.wr { --sp:128px }
+  /* Room for the skyline, which grows with the width, under the words. */
+  html .tp { padding-top:calc(96px*var(--z));padding-bottom:12.2vw }
+  html .tp.deep { padding-bottom:15vw }
+  html .lb { min-height:50vw }
+  html .ci { min-height:52vw }
+}

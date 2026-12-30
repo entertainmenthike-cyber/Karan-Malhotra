@@ -39,7 +39,10 @@ const config: NextConfig = {
       { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
     ] },
     { source: '/admin/:path*', headers: [{ key: 'Content-Security-Policy', value: admin }, { key: 'X-Robots-Tag', value: 'noindex, nofollow' }, { key: 'Referrer-Policy', value: 'same-origin' }] },
+    // Pictures uploaded in the dashboard may appear in image search. Nothing else under /api/ may.
+    ...['/api/((?!media/file/).*)', '/next/:path*'].map((source) => ({ source, headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] })),
     { source: '/a/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }] },
+    { source: '/a/fonts/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
     // Test addresses, such as *.vercel.app, never reach search results. The real domain does.
     { source: '/:path*', missing: [{ type: 'host', value: site.host }], headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
   ],

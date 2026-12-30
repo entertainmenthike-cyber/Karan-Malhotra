@@ -1,7 +1,8 @@
-import type { CollectionAfterReadHook, CollectionConfig } from 'payload'
+import type { CollectionAfterReadHook, CollectionConfig, UploadConfig } from 'payload'
 import { isSignedIn } from '../access'
 import { refreshAfterChange, refreshAfterDelete } from '../hooks/revalidate'
 
+type UploadHandler = NonNullable<UploadConfig['handlers']>[number]
 const webp = { format: 'webp' as const, options: { quality: 80 } }
 
 const showStoredThumbnail: CollectionAfterReadHook = ({ doc }) => {
@@ -9,6 +10,20 @@ const showStoredThumbnail: CollectionAfterReadHook = ({ doc }) => {
   const url = small?.filename ? small.url : doc.mimeType?.startsWith('image/') ? doc.url : null
   return url ? { ...doc, thumbnailURL: url } : doc
 }
+
+const sizeNames = ['small', 'medium', 'large', 'share'] as const
+
+/** Unknown pictures are "not found", not a server error. Pictures in cloud storage are sent on to their real address. */
+const findStored = (async (req, { params: { filename } }) => {
+  const { docs: [file] } = await req.payload.find({
+    collection: 'media', depth: 0, limit: 1, pagination: false,
+    where: { or: [{ filename: { equals: filename } }, ...sizeNames.map((n) => ({ [`sizes.${n}.filename`]: { equals: filename } }))] },
+    select: { filename: true, url: true, sizes: true },
+  })
+  if (!file) return Response.json({ errors: [{ message: 'Not found.' }] }, { status: 404 })
+  const url = file.filename === filename ? file.url : sizeNames.map((n) => file.sizes?.[n]).find((x) => x?.filename === filename)?.url
+  if (url?.startsWith('https://') && !new URL(url).pathname.startsWith('/api/')) return Response.redirect(url, 302)
+}) as UploadHandler
 
 export const Media: CollectionConfig = {
   slug: 'media',
@@ -23,6 +38,7 @@ export const Media: CollectionConfig = {
     staticDir: 'media',
     // SVG is left out on purpose: an SVG can carry scripts.
     mimeTypes: ['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/gif', 'application/pdf'],
+    handlers: [findStored],
     focalPoint: true,
     adminThumbnail: 'small',
     imageSizes: [

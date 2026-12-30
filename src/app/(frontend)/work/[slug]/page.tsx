@@ -39,7 +39,7 @@ export default async function Story({ params }: Props) {
     {compare?.title && <section className="nn sp"><div className="wr"><H2>{compare.title}</H2><p className="p as mt14 mb36">{compare.text}</p><BeforeAfter before={compare.beforeImage} after={compare.afterImage} /><div className="bal"><span>Before</span><span className="y">After</span></div></div></section>}
     {Boolean(did?.steps?.length) && <section className="bb sp"><div className="wr"><H2 mb={52}>{did!.title}</H2><ol className="sts">
       {did!.steps!.map((x, i) => <li key={x.id} className={`stp${i % 2 ? ' fl2' : ''}`} data-in="up"><div className="bi"><Picture pic={x.image} /></div><div className="col14"><h3 className="h3" style={s('clamp(30px,3.2vw,46px)')}>{x.title}</h3><p className="p s19">{x.text}</p></div></li>)}</ol></div></section>}
-    {Boolean(changed?.results?.length) && <section className="rs r2"><img src="/a/art/dusk.svg" alt="" className="dsk" /><div className="wr rel"><H2 mb={28}>{changed!.title}</H2><Results items={changed!.results} /></div></section>}
+    {Boolean(changed?.results?.length) && <section className="rs r2"><img src="/a/art/dusk.svg" alt="" className="dsk" loading="lazy" /><div className="wr rel"><H2 mb={28}>{changed!.title}</H2><Results items={changed!.results} /></div></section>}
     {p.body && <section className="bb sp"><div className="wr"><div className="prose story"><Rich data={p.body} /></div></div></section>}
     {(lesson?.title || next?.title) && <section className="nn sp"><div className="wr">
       {lesson?.title && <div className="two ts solo"><div className="col14"><h3 className="h3" style={s('clamp(30px,3vw,44px)')}>{lesson.title}</h3><p className="p">{lesson.text}</p></div></div>}

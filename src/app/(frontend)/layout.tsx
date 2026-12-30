@@ -2,6 +2,7 @@ import type { Viewport } from 'next'
 import { draftMode } from 'next/headers'
 import '@/styles/site.css'
 import '@/styles/extra.css'
+import '@/styles/screens.css'
 import { Counting } from '@/components/site/Counting'
 import { Header } from '@/components/site/Header'
 import { LivePreview } from '@/components/site/LivePreview'
@@ -9,7 +10,7 @@ import { Motion } from '@/components/site/Motion'
 import { PhoneBar } from '@/components/site/PhoneBar'
 import { getGlobal } from '@/lib/data'
 
-export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#0A1C17', colorScheme: 'dark' }
+export const viewport: Viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#0A1C17', colorScheme: 'dark' }
 // Also picks up posts dated in the future. Publishing refreshes pages straight away.
 export const revalidate = 1800
 
