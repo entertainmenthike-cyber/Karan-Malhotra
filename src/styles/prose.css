@@ -1,0 +1,33 @@
+/* Text written in the dashboard editor. */
+.prose>p,.prose>ul,.prose>ol,.prose blockquote p { font-size:clamp(19px,1.45vw,21px);line-height:1.66;text-wrap:pretty }
+.prose>p { margin:0 }
+.prose p.has-text-align-center { text-align:center }
+.prose h2 { margin:28px 0 0;font-size:clamp(31px,3vw,44px);line-height:1.12;scroll-margin-top:90px }
+.prose h3 { margin:16px 0 0;font-size:clamp(25px,2.2vw,32px);line-height:1.16 }
+.prose h4 { font:600 21px/1.35 'Anek Latin',sans-serif;margin:12px 0 0 }
+.prose>ul,.prose>ol { margin:0;padding-left:28px;display:flex;flex-direction:column;gap:12px }
+.prose li { padding-left:6px }
+.prose a { color:#F2B632;text-underline-offset:4px }
+.prose .b { color:#0A1C17 }
+.prose a.lk.h { color:#F3F0DC }
+.prose a.as { color:#B4C9BF }
+.prose .wp-block-pullquote { margin:20px 0;padding:0 }
+.prose .wp-block-pullquote blockquote { margin:0 }
+.prose .wp-block-pullquote p { font:400 clamp(34px,3.6vw,54px)/1.12 'Rozha One',serif;margin:0;color:#F2B632;text-wrap:balance }
+.prose blockquote.wp-block-quote { margin:12px 0;padding:4px 0 4px 28px;background:none }
+.prose blockquote.wp-block-quote p { margin:0;color:#F3F0DC;font-weight:500 }
+.prose cite { font-style:normal;color:#B4C9BF;font-size:17px }
+.prose figure { margin:12px 0 }
+.prose figure img { display:block;max-width:100%;height:auto;border:8px solid #0A1C17;box-sizing:border-box }
+.prose figcaption { font-size:17px;line-height:1.45;color:#B4C9BF;margin-top:10px }
+.prose .wp-block-gallery { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px }
+.prose .wp-block-gallery figure { margin:0 }
+.prose .wp-block-table { overflow-x:auto }
+.prose table { border-collapse:collapse;width:100% }
+.prose th,.prose td { text-align:left;vertical-align:top;padding:14px 18px 14px 0;font-size:18px;line-height:1.45;border-top:2px solid #2C5C4A }
+.prose thead th { border-top:0;font-weight:600;color:#F2B632 }
+.prose hr { border:0;border-top:2px solid #2C5C4A;width:100%;margin:20px 0 }
+.prose pre { background:#0A1C17;padding:18px;overflow-x:auto;font-size:16px;line-height:1.5 }
+.prose video,.prose audio { width:100% }
+.prose .wp-block-button__link { display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:#F2B632;color:#0A1C17;font-weight:600;font-size:17px;border-radius:3px;text-decoration:none }
+.prose iframe { max-width:100% }

@@ -1,0 +1,48 @@
+import { withPayload } from '@payloadcms/next/withPayload'
+import type { NextConfig } from 'next'
+
+const site = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://karanmalhotra.in')
+const dev = process.env.NODE_ENV !== 'production'
+const csp = (o: Record<string, string>) => Object.entries(o).map(([k, v]) => `${k} ${v}`.trim()).join('; ')
+const shared = { 'default-src': "'self'", 'style-src': "'self' 'unsafe-inline'", 'font-src': "'self' data:", 'media-src': "'self'", 'frame-ancestors': "'self'", 'base-uri': "'self'", 'form-action': "'self'", 'object-src': "'none'" }
+const evalDev = dev ? " 'unsafe-eval'" : ''
+const blob = 'https://*.public.blob.vercel-storage.com'
+
+const website = csp({
+  ...shared,
+  'script-src': `'self' 'unsafe-inline'${evalDev} https://www.googletagmanager.com https://*.clarity.ms`,
+  'img-src': `'self' data: https://i.ytimg.com ${blob} https://*.google-analytics.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com`,
+  'connect-src': "'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms",
+  'frame-src': 'https://www.youtube-nocookie.com',
+})
+const admin = csp({
+  ...shared,
+  'script-src': `'self' 'unsafe-inline'${evalDev}`,
+  'img-src': `'self' data: blob: ${blob}`,
+  'connect-src': `'self' ${blob} https://vercel.com https://blob.vercel-storage.com`,
+  'worker-src': "'self' blob:",
+  'frame-src': "'self'",
+})
+
+const config: NextConfig = {
+  poweredByHeader: false,
+  // Pages end in a slash, but the dashboard and its API must not, so src/proxy.ts adds it.
+  skipTrailingSlashRedirect: true,
+  headers: async () => [
+    { source: '/:path*', headers: [
+      { key: 'Content-Security-Policy', value: website },
+      { key: 'Strict-Transport-Security', value: 'max-age=31536000' },
+      { key: 'X-Content-Type-Options', value: 'nosniff' },
+      { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+      { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+      { key: 'Cross-Origin-Opener-Policy', value: 'same-origin-allow-popups' },
+      { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
+    ] },
+    { source: '/admin/:path*', headers: [{ key: 'Content-Security-Policy', value: admin }, { key: 'X-Robots-Tag', value: 'noindex, nofollow' }, { key: 'Referrer-Policy', value: 'same-origin' }] },
+    { source: '/a/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }] },
+    // Test addresses, such as *.vercel.app, never reach search results. The real domain does.
+    { source: '/:path*', missing: [{ type: 'host', value: site.host }], headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
+  ],
+}
+
+export default withPayload(config, { devBundleServerPackages: false })

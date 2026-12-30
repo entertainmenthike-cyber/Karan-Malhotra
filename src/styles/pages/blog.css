@@ -1,0 +1,37 @@
+.tp { position:relative;overflow:hidden;background:#0A1C17;padding:96px 0 176px }
+.bm { position:absolute;top:0;bottom:0;left:0;width:46%;background:linear-gradient(90deg,rgba(255,240,184,0),rgba(255,240,184,.6),rgba(255,240,184,0));opacity:0;pointer-events:none }
+@media (max-width:960px) {
+  .tp { padding:56px 0 132px }
+}
+.ft { display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);background:#0A1C17;margin-top:-120px;border:10px solid #0A1C17;box-shadow:0 0 90px rgba(255,236,170,.16) }
+.ft img { display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1.5;transition:transform 520ms cubic-bezier(.2,.75,.2,1) }
+.fc { display:flex;flex-direction:column;justify-content:center;gap:12px;padding:36px clamp(20px,3vw,44px) }
+@media (hover:hover) {
+  .ft:hover img { transform:scale(1.035) }
+}
+.tools { display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;margin:64px 0 44px }
+.sr { display:flex;align-items:center;gap:14px;flex:0 1 320px }
+.sr input { flex:1;min-width:0;min-height:48px;box-sizing:border-box;padding:0 12px;font-size:18px;color:#F3F0DC;background:#0A1C17;border:2px solid #5E8575;border-radius:3px }
+.vh { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%) }
+@media (max-width:760px) {
+  .ft { grid-template-columns:minmax(0,1fr);border-width:8px;margin-top:-104px }
+  .tools { margin:44px 0 32px }
+  .sr { flex-basis:100% }
+  .ch1 { flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -5.1vw;padding:4px 5.1vw;max-width:100vw }
+  .ch1::-webkit-scrollbar { display:none }
+  .cp { flex:none }
+  .nxt .b { width:100% }
+}
+.tp.deep { padding-bottom:216px }
+.pbs { padding-bottom:var(--sp) }
+.fh { font-size:clamp(34px,3.7vw,54px);line-height:1.08;margin:0 }
+.fc .p { line-height:1.45 }
+.sr label { font-size:16px;font-weight:600 }
+.nof { display:flex;flex-direction:column;gap:14px;align-items:flex-start;padding:40px 0 }
+.nof[hidden],.gr>[hidden],.ft[hidden] { display:none }
+.pagination { margin-top:56px }
+.nav-links { display:flex;flex-wrap:wrap;gap:8px }
+.nav-links>* { min-width:48px;min-height:48px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;border:2px solid #5E8575;color:#F3F0DC;text-decoration:none;padding:0 14px;font-weight:600 }
+.nav-links .current { background:#F2B632;border-color:#F2B632;color:#0A1C17 }
+.pagination .screen-reader-text { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%) }
+.nof .h3 { margin:0 }

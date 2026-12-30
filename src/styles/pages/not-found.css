@@ -1,0 +1,9 @@
+.lost { position:relative;min-height:732px;overflow:hidden;background:#0A1C17;display:flex;align-items:center;touch-action:pan-y }
+.lost a { pointer-events:auto }
+.dark0 { position:absolute;inset:0;background:radial-gradient(circle 230px at var(--x,76%) var(--y,74%),rgba(10,28,23,0) 0,rgba(10,28,23,.25) 60%,rgba(8,20,16,.95) 100%) }
+@media (max-width:620px) {
+  .lost { align-items:flex-start;padding-top:56px;min-height:700px;box-sizing:border-box }
+  .dark0 { background:radial-gradient(circle 150px at var(--x,62%) var(--y,82%),rgba(10,28,23,0) 0,rgba(10,28,23,.25) 60%,rgba(8,20,16,.95) 100%) }
+}
+.nfw { position:relative;pointer-events:none }
+.nfw .lead { max-width:22em }

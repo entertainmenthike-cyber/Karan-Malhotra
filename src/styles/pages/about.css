@@ -1,0 +1,27 @@
+.tp { position:relative;overflow:hidden;background:#0A1C17;padding:96px 0 176px }
+.bm { position:absolute;top:0;bottom:0;left:0;width:46%;background:linear-gradient(90deg,rgba(255,240,184,0),rgba(255,240,184,.6),rgba(255,240,184,0));opacity:0;pointer-events:none }
+@media (max-width:960px) {
+  .tp { padding:56px 0 132px }
+}
+.ab { padding:112px 0 240px }
+.ab h1 { max-width:5.6em }
+.blf { list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px }
+.rdl { list-style:none;margin:0;padding:0;position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px 64px }
+.rdl li { display:grid;grid-template-columns:104px minmax(0,1fr);gap:24px;align-items:start }
+.stn { display:flex;align-items:flex-end;justify-content:center;width:104px;height:126px;box-sizing:border-box;padding-bottom:18px;border-radius:52px 52px 4px 4px;background:linear-gradient(#F2B632 52px,#F3F0DC 52px);color:#0A1C17;font-size:34px;line-height:1;border-bottom:8px solid #C8C39F }
+@media (max-width:960px) {
+  .ab { padding:56px 0 450px;background:#1B3A2B }
+  .ab .im { object-position:86% 100%!important;top:auto!important;height:470px!important;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%) }
+  .blf,.rdl { grid-template-columns:minmax(0,1fr) }
+  .rdl { gap:0 }
+  .rdl li { padding-bottom:36px;position:relative;grid-template-columns:84px minmax(0,1fr);gap:20px }
+  .rdl li:not(:last-child)::before { content:"";position:absolute;left:39px;top:0;bottom:0;width:6px;background:repeating-linear-gradient(#F2B632 0 16px,transparent 16px 30px) }
+  .stn { position:relative;width:84px;height:104px;font-size:28px;padding-bottom:14px;border-radius:42px 42px 4px 4px;background:linear-gradient(#F2B632 42px,#F3F0DC 42px);border-bottom-width:6px }
+}
+.por { width:100%;aspect-ratio:4/5;border:10px solid #0A1C17;box-sizing:border-box;overflow:hidden }
+.por img { width:100%;height:100%;object-fit:cover;display:block }
+.bel { border-top:4px solid #F2B632;padding-top:20px }
+.ab .im { object-position:82% 50% }
+.rdt { display:flex;flex-direction:column;gap:6px;padding-top:10px }
+.edu { margin-top:56px;max-width:36em }
+.ab .lead { max-width:23em }
