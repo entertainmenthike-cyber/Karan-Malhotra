@@ -1,8 +1,14 @@
-import type { CollectionConfig } from 'payload'
+import type { CollectionAfterReadHook, CollectionConfig } from 'payload'
 import { isSignedIn } from '../access'
 import { refreshAfterChange, refreshAfterDelete } from '../hooks/revalidate'
 
 const webp = { format: 'webp' as const, options: { quality: 80 } }
+
+const showStoredThumbnail: CollectionAfterReadHook = ({ doc }) => {
+  const small = doc.sizes?.small
+  const url = small?.filename ? small.url : doc.mimeType?.startsWith('image/') ? doc.url : null
+  return url ? { ...doc, thumbnailURL: url } : doc
+}
 
 export const Media: CollectionConfig = {
   slug: 'media',
@@ -10,7 +16,9 @@ export const Media: CollectionConfig = {
   admin: { group: 'Content', useAsTitle: 'filename', defaultColumns: ['filename', 'alt', 'updatedAt'] },
   // Visitors can open a picture they were given, but cannot list the library.
   access: { read: ({ req }) => Boolean(req.user) || Boolean(req.pathname?.includes('/media/file/')), create: isSignedIn, update: isSignedIn, delete: isSignedIn },
-  hooks: { afterChange: [refreshAfterChange], afterDelete: [refreshAfterDelete] },
+  // The admin's small preview needs the final address of the small size, wherever the files are stored.
+  forceSelect: { _objectKey: true, url: true, filename: true, mimeType: true, sizes: { small: { url: true, filename: true } } },
+  hooks: { afterRead: [showStoredThumbnail], afterChange: [refreshAfterChange], afterDelete: [refreshAfterDelete] },
   upload: {
     staticDir: 'media',
     // SVG is left out on purpose: an SVG can carry scripts.
