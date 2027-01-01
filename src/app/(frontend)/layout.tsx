@@ -3,7 +3,7 @@ import { draftMode } from 'next/headers'
 import '@/styles/site.css'
 import '@/styles/extra.css'
 import '@/styles/screens.css'
-import { Counting } from '@/components/site/Counting'
+import { CookieChoices, Counting } from '@/components/site/Counting'
 import { Header } from '@/components/site/Header'
 import { LivePreview } from '@/components/site/LivePreview'
 import { Motion } from '@/components/site/Motion'
@@ -19,6 +19,7 @@ export const revalidate = 1800
 export default async function Layout({ children }: { children: React.ReactNode }) {
   const [site, nav, form, draft] = await Promise.all([getGlobal('site'), getGlobal('navigation'), getGlobal('form-settings'), draftMode()])
   const country = site.country && /^[A-Z]{2}$/i.test(site.country) ? new Intl.DisplayNames('en', { type: 'region' }).of(site.country.toUpperCase()) : null
+  const counts = !draft.isEnabled && Boolean(site.ga4 || site.clarity)
   return (
     <html lang="en-IN">
       <head>
@@ -30,7 +31,8 @@ export default async function Layout({ children }: { children: React.ReactNode }
         <link rel="manifest" href="/a/icons/site.webmanifest" />
         {site.googleVerification && <meta name="google-site-verification" content={site.googleVerification} />}
         {site.bingVerification && <meta name="msvalidate.01" content={site.bingVerification} />}
-        <script defer src="/a/js/motion.min.js" />
+        <script dangerouslySetInnerHTML={{ __html: "addEventListener('pagereveal',function(e){if(e.viewTransition)window.kmCame=1})" }} />
+        <script defer src="/a/js/motion.min.js?v=2" />
       </head>
       <body>
         <a className="skip" href="#main">Skip to the page</a>
@@ -41,12 +43,12 @@ export default async function Layout({ children }: { children: React.ReactNode }
             {Boolean(nav.footerFirst?.length) && <div className="fl">{nav.footerFirst!.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}</div>}
             <Socials items={site.socials} />
             <p className="cpy">© <Year made={Number(new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Asia/Kolkata' }).format(new Date()))} /> {site.name}. All rights reserved.</p>
-            <div className="fl lgl">{nav.footerLast?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}{country && <span className="cty">{country}</span>}</div>
+            <div className="fl lgl">{nav.footerLast?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}{counts && <CookieChoices />}{country && <span className="cty">{country}</span>}</div>
           </div></footer>
           <PhoneBar label={nav.phoneButton?.label} url={nav.phoneButton?.url} />
         </div>
         {!draft.isEnabled && <Motion />}
-        {draft.isEnabled ? <LivePreview /> : (site.ga4 || site.clarity) ? <Counting ga4={site.ga4} clarity={site.clarity} privacy={form.privacy?.url || '/privacy-policy/'} /> : null}
+        {draft.isEnabled ? <LivePreview /> : counts ? <Counting ga4={site.ga4} clarity={site.clarity} privacy={form.privacy?.url || '/privacy-policy/'} /> : null}
       </body>
     </html>
   )

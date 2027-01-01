@@ -12,7 +12,7 @@ export function Picture({ pic, className, par, first, wipe, plain, style, sizes 
   const url = src(pic)
   if (!url) return null
   const set = up ? [up.sizes?.small, up.sizes?.medium, up.sizes?.large].filter((s) => s?.url && s.width).map((s) => `${s!.url} ${s!.width}w`).join(', ') : ''
-  const motion = { ...(par ? { 'data-par': par } : {}), ...(wipe ? { 'data-load': 'wipe', 'data-wait': '300' } : {}) }
+  const motion = { ...(par ? { 'data-par': par } : {}), ...(wipe ? { 'data-load': 'wipe', 'data-wait': '300', 'data-cover': '' } : {}) }
   return (
     <img src={url} srcSet={set || undefined} sizes={set ? sizes : undefined} alt={pic?.alt || up?.alt || ''} className={className} style={style} {...motion}
       {...(plain ? {} : { width: up?.width ?? 960, height: up?.height ?? 600 })}

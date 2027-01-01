@@ -43,20 +43,20 @@ export default async function HomePage() {
       <span className="bm" data-beam="" aria-hidden="true" />
     </section>
     <section className="rs"><img src="/a/art/dusk.svg" alt="" className="dsk" loading="lazy" /><div className="wr rel">
-      <H2 className="h" s="clamp(42px,6.05vw,88px)">{home.claim}</H2>{home.claimText && <div className="iv"><p className="p lead">{home.claimText}</p></div>}
+      <H2 className="h" s="clamp(42px,6.05vw,88px)">{home.claim}</H2>{home.claimText && <div className="iv"><p className="p lead" data-in="up" data-i="2">{home.claimText}</p></div>}
       <Results items={home.results} /></div></section>
     {Boolean(home.signs?.length) && <Signs signs={home.signs!} title={home.signsTitle} link={home.signsLink} />}
-    {feature?.title && <section className="cs bb"><div className="ci"><Picture pic={feature.image} className="tall" par=".9" /></div>
-      <div className="ct2"><H2>{feature.title}</H2><p className="p">{feature.text}</p>
+    {feature?.title && <section className="cs bb"><div className="ci" data-in="lights"><Picture pic={feature.image} className="tall" par=".9" /></div>
+      <div className="ct2"><H2>{feature.title}</H2><p className="p" data-in="up" data-i="1">{feature.text}</p>
         {feature.after && <div className="d mny">{feature.before && <span className="as">{feature.before}</span>} <span className="y" data-in="count" data-from={feature.from ?? undefined} suppressHydrationWarning>{feature.after}</span></div>}
-        <div><Go link={feature.button} /></div></div></section>}
+        <div data-in="up" data-i="2"><Go link={feature.button} /></div></div></section>}
     {Boolean(offers.offers?.length) && <Offers title={home.offersTitle} offers={offers.offers!.map(({ id, title, short }) => ({ id, title, short }))} />}
     {first && <section className="gg sp"><div className="wr">
       <div className="bhd"><div><H2>{home.blogTitle}</H2><p className="p mt14">{home.blogText}</p></div><Go link={home.blogButton} /></div>
       <div className="hb"><BlogCard card={first} className="bg" motion={0} />{others.length > 0 && <div className="hs cr">{others.map((c, i) => <BlogCard key={c.href} card={c} motion={i + 1} />)}</div>}</div>
       <div className="oh"><Go link={home.blogButton} className="b full" /></div></div></section>}
     {home.labTitle && <section className="lb"><div className="ls" aria-hidden="true"><img src="/a/art/lab_sky.svg" alt="" loading="lazy" /><img src="/a/art/record.svg" alt="" loading="lazy" className="rc" data-spin="" /><img src="/a/art/lab_front.svg" alt="" loading="lazy" /></div>
-      <div className="wr"><div className="lt"><H2>{home.labTitle}</H2><p className="p">{home.labText}</p><Go link={home.labLink} className="lk" ev="" /></div></div></section>}
+      <div className="wr"><div className="lt"><H2>{home.labTitle}</H2><p className="p" data-in="up" data-i="1">{home.labText}</p><div data-in="up" data-i="2"><Go link={home.labLink} className="lk" ev="" /></div></div></div></section>}
     <ContactBoard page="/" />
   </>)
 }

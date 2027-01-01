@@ -16,7 +16,7 @@ export default async function Work() {
   const items = projects.map((p, i) => {
     const type = doc<WorkType>(p.type)
     const flip = i % 2 ? ' fl2' : ''
-    const inside = <><span className="bi"><Picture pic={p.cover} first={i === 0} /></span><span className="wt">{type && <span className="cat y">{type.title}</span>}<span className="bh d wh">{p.title}</span>
+    const inside = <><span className="bi" data-in="lights" data-i="3"><Picture pic={p.cover} first={i === 0} /></span><span className="wt">{type && <span className="cat y">{type.title}</span>}<span className="bh d wh">{p.title}</span>
       <span className="p s19">{p.summary}</span><span className="as s17">{p.role}</span>{p.hasStory ? <span className="b st">{p.action}</span> : p.soon && <span className="as s17">{p.soon}</span>}</span></>
     return { key: String(p.id), type: type?.slug, view: p.hasStory ? <a href={`/work/${p.slug}/`} className={`wk bc${flip}`} data-ev="project">{inside}</a> : <div className={`wk${flip}`}>{inside}</div> }
   })

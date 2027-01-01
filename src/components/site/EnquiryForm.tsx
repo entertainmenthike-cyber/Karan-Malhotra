@@ -67,7 +67,7 @@ export function EnquiryForm({ s, id, page, full }: { s: Omit<FormSetting, 'notif
   }
   return (
     <div className="fmw" id="form" aria-live="polite">
-      <form ref={form} className="fm on" method="post" action="/api/enquiry" noValidate={scripted} onSubmit={send}
+      <form data-clarity-mask="true" ref={form} className="fm on" method="post" action="/api/enquiry" noValidate={scripted} onSubmit={send}
         onInput={(e) => { const n = (e.target as HTMLInputElement).name as Needed; if (tried.current && check[n]) setErrors((was) => ({ ...was, [n]: check[n]((e.target as HTMLInputElement).value) })) }}>
         <input type="hidden" name="page" value={page} />
         <div className="hp" aria-hidden="true"><label htmlFor={`${id}website`}>Leave this empty</label><input id={`${id}website`} name="website" tabIndex={-1} autoComplete="off" /></div>

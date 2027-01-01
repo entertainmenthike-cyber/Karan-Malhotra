@@ -31,7 +31,8 @@ export default async function Plain({ params }: Props) {
   const text = <div data-read="" className="prose rd pr0"><Rich data={p.body} /></div>
   return (<>
     <JsonLd data={graph(site, { path: here, crumbs: [[p.title, here]], ...describe({ title: p.title, description: richText(p.body), seo: p.meta }, site) })} />
+    {parts.length > 3 && <div className="pb" aria-hidden="true"><span data-bar="" /></div>}
     <section className="bb pgs"><div className="wr"><h1 className="h1" style={{ '--s': 'clamp(46px,6.6vw,96px)' } as React.CSSProperties} data-load="title" data-wait="180">{p.title}</h1>
-      {p.note && <p className="as s18 mt20">{p.note}</p>}{parts.length > 3 ? <div className="al alp"><Contents items={parts} />{text}</div> : text}</div></section>
+      {p.note && <p className="as s18 mt20" data-load="up" data-wait="420">{p.note}</p>}{parts.length > 3 ? <div className="al alp"><Contents items={parts} />{text}</div> : text}</div></section>
   </>)
 }

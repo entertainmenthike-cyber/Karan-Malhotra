@@ -2,7 +2,7 @@
  {
   "slug": "privacy-policy",
   "title": "Privacy Policy",
-  "note": "Last updated 1 January 2027.",
+  "note": "Last updated 2 January 2027.",
   "body": {
    "root": {
     "format": "",
@@ -42,7 +42,7 @@
       "children": [
        {
         "type": "text",
-        "text": "The short version: I collect only what you send me and the little the website needs to run. I do not sell it or share it for advertising.",
+        "text": "The short version: I collect only what you send me and the little the website needs to run. I do not sell it.",
         "format": 0,
         "detail": 0,
         "mode": "normal",
@@ -646,6 +646,114 @@
             "children": [
              {
               "type": "text",
+              "text": "Pages you open, clicks and scrolling",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Only if you accept cookies",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "To see what works on the website and fix what does not",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
               "text": "Technical records, such as your internet address, browser type, the page asked for and the time",
               "format": 0,
               "detail": 0,
@@ -944,7 +1052,7 @@
       "children": [
        {
         "type": "text",
-        "text": "Cookies and what your browser remembers",
+        "text": "Cookies",
         "format": 0,
         "detail": 0,
         "mode": "normal",
@@ -964,380 +1072,7 @@
       "children": [
        {
         "type": "text",
-        "text": "This website sets no cookies for ordinary visitors. It can keep two small notes in your own browser:",
-        "format": 0,
-        "detail": 0,
-        "mode": "normal",
-        "style": "",
-        "version": 1
-       }
-      ]
-     },
-     {
-      "format": "",
-      "indent": 0,
-      "version": 1,
-      "direction": "ltr",
-      "type": "table",
-      "children": [
-       {
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "direction": "ltr",
-        "type": "tablerow",
-        "children": [
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 1,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Note",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 1,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "What it holds",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 1,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "How long",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "direction": "ltr",
-        "type": "tablerow",
-        "children": [
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "km_src",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "The address of the website that first sent you here. I receive it only if you send a form",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Until you clear this site’s data",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "direction": "ltr",
-        "type": "tablerow",
-        "children": [
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "km_ok",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Your answer, if the site ever asks to count your visit",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Until you clear this site’s data",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "format": "",
-      "indent": 0,
-      "version": 1,
-      "direction": "ltr",
-      "type": "paragraph",
-      "textFormat": 0,
-      "textStyle": "",
-      "children": [
-       {
-        "type": "text",
-        "text": "Cookies are used for the private dashboard, where I sign in to manage the website. Visitors never need it.",
-        "format": 0,
-        "detail": 0,
-        "mode": "normal",
-        "style": "",
-        "version": 1
-       }
-      ]
-     },
-     {
-      "format": "",
-      "indent": 0,
-      "version": 1,
-      "direction": "ltr",
-      "type": "paragraph",
-      "textFormat": 0,
-      "textStyle": "",
-      "children": [
-       {
-        "type": "text",
-        "text": "You can remove these notes at any time by clearing this site’s data in your browser settings.",
+        "text": "This website sets no cookies unless you accept them. It can also keep two small notes in your own browser: the website that first sent you here, which I receive only if you send a form, and your answer to the cookie question. Both stay until you clear this site’s data.",
         "format": 0,
         "detail": 0,
         "mode": "normal",
@@ -1356,7 +1091,7 @@
       "children": [
        {
         "type": "text",
-        "text": "Counting visits",
+        "text": "Analytics",
         "format": 0,
         "detail": 0,
         "mode": "normal",
@@ -1376,7 +1111,7 @@
       "children": [
        {
         "type": "text",
-        "text": "Visit counting is off today. If I turn it on, the website will ask you first, and will name the tool, which would be Google Analytics, Microsoft Clarity or both. Nothing from them loads unless you say yes.",
+        "text": "I use Google Analytics and Microsoft Clarity to understand how people use this website. They load only after you accept cookies, and they can show me the pages you open, your clicks and scrolling, your rough location and your device. What you type in the contact form is hidden from Clarity.",
         "format": 0,
         "detail": 0,
         "mode": "normal",
@@ -1396,7 +1131,91 @@
       "children": [
        {
         "type": "text",
-        "text": "If your browser sends a Do Not Track or Global Privacy Control signal, the website treats it as a no and does not ask. To change a yes to a no, clear this site’s data in your browser. Saying no changes nothing about what you can read here.",
+        "text": "Google and Microsoft handle this information under their own terms: the ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "https://policies.google.com/privacy",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "Google privacy policy",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " and the ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "https://www.microsoft.com/privacy/privacystatement",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "Microsoft privacy statement",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ".",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "You can change your answer at any time with “Cookie choices” at the bottom of any page where the question is used. If your browser already tells websites not to track you, I take that as a no.",
         "format": 0,
         "detail": 0,
         "mode": "normal",
@@ -1494,453 +1313,12 @@
       "children": [
        {
         "type": "text",
-        "text": "I read the enquiries myself. These companies store or carry information so the website can work:",
+        "text": "I read the enquiries myself. Hosting, database and email companies help me run the website and reply to you, and Google and Microsoft provide the analytics if you accept cookies.",
         "format": 0,
         "detail": 0,
         "mode": "normal",
         "style": "",
         "version": 1
-       }
-      ]
-     },
-     {
-      "format": "",
-      "indent": 0,
-      "version": 1,
-      "direction": "ltr",
-      "type": "table",
-      "children": [
-       {
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "direction": "ltr",
-        "type": "tablerow",
-        "children": [
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 1,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Company",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 1,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "What it does",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 1,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Where",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "direction": "ltr",
-        "type": "tablerow",
-        "children": [
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Vercel",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Hosts the website, runs the contact form and keeps short technical records",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Singapore for the contact form. Pages are delivered from servers near you",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "direction": "ltr",
-        "type": "tablerow",
-        "children": [
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Neon",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Stores the website’s database, including enquiries",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Singapore",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "direction": "ltr",
-        "type": "tablerow",
-        "children": [
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Email companies",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Carry messages between us, and alerts to me if I turn them on",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "direction": "ltr",
-          "type": "tablecell",
-          "headerState": 0,
-          "colSpan": 1,
-          "rowSpan": 1,
-          "backgroundColor": null,
-          "children": [
-           {
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "direction": "ltr",
-            "type": "paragraph",
-            "textFormat": 0,
-            "textStyle": "",
-            "children": [
-             {
-              "type": "text",
-              "text": "Depends on the company, and on yours",
-              "format": 0,
-              "detail": 0,
-              "mode": "normal",
-              "style": "",
-              "version": 1
-             }
-            ]
-           }
-          ]
-         }
-        ]
        }
       ]
      },
@@ -1994,7 +1372,7 @@
       "children": [
        {
         "type": "text",
-        "text": "As the table shows, some information is stored or handled outside India. I use established companies that protect it under their own contracts and security rules, and I follow any limits Indian law places on sending information abroad.",
+        "text": "Enquiries are stored in Singapore, and the companies above may handle information in other countries. I use established companies that protect it under their own contracts and security rules, and I follow any limits Indian law places on sending information abroad.",
         "format": 0,
         "detail": 0,
         "mode": "normal",
@@ -2042,7 +1420,7 @@
         "children": [
          {
           "type": "text",
-          "text": "Enquiries that do not become work:",
+          "text": "Enquiries:",
           "format": 1,
           "detail": 0,
           "mode": "normal",
@@ -2051,7 +1429,39 @@
          },
          {
           "type": "text",
-          "text": " up to 24 months after our last message, then I delete them.",
+          "text": " I may keep our messages on record, so I can pick up where we left off. If you want yours removed, email ",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 3,
+          "direction": "ltr",
+          "type": "link",
+          "fields": {
+           "linkType": "custom",
+           "url": "mailto:info@karanmalhotra.in",
+           "newTab": false
+          },
+          "children": [
+           {
+            "type": "text",
+            "text": "info@karanmalhotra.in",
+            "format": 0,
+            "detail": 0,
+            "mode": "normal",
+            "style": "",
+            "version": 1
+           }
+          ]
+         },
+         {
+          "type": "text",
+          "text": " and I will delete them, unless the law says I must keep them.",
           "format": 0,
           "detail": 0,
           "mode": "normal",
@@ -2098,7 +1508,7 @@
         "children": [
          {
           "type": "text",
-          "text": "Technical records:",
+          "text": "Analytics and technical records:",
           "format": 1,
           "detail": 0,
           "mode": "normal",
@@ -2107,7 +1517,7 @@
          },
          {
           "type": "text",
-          "text": " a short time, set by the hosting company.",
+          "text": " for the periods set in those services.",
           "format": 0,
           "detail": 0,
           "mode": "normal",
@@ -2129,7 +1539,7 @@
       "children": [
        {
         "type": "text",
-        "text": "Ask me and I will delete your information sooner, unless the law says I must keep it. Backup copies clear a short time after that.",
+        "text": "Backup copies clear a short time after I delete something.",
         "format": 0,
         "detail": 0,
         "mode": "normal",

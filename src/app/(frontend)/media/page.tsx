@@ -21,6 +21,6 @@ export default async function MediaIndex() {
           <span className="bi"><Picture pic={m.cover} /></span><span className="bt"><span className="bh d">{m.title}</span>{m.outlet && <span className="mds">{m.outlet}</span>}<span className="cat y s17 mt8">{m.action || (here ? 'Read the article' : 'See it there')}</span></span></a></li>
       })}</ul></div></section>}
     {stage?.title && <section className="on yy sp"><div className="wr two ts"><div className="col20 afs"><H2 className="n">{stage.title}</H2><p className="p n">{stage.text}</p><Go link={stage.button} className="b dark" /></div>
-      <ul className="tps">{stage.topics?.map((t) => <li key={t.id} className="d">{t.text}</li>)}</ul></div></section>}
+      <ul className="tps">{stage.topics?.map((t, i) => <li key={t.id} className="d" data-in="up" data-i={i}>{t.text}</li>)}</ul></div></section>}
   </>)
 }

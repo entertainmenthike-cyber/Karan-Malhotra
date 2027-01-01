@@ -16,6 +16,7 @@
     "migrate": "payload migrate",
     "migrate:create": "payload migrate:create",
     "generate": "payload generate:types && payload generate:importmap",
+    "motion": "esbuild src/vendor/motion.js --minify --outfile=public/a/js/motion.min.js",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

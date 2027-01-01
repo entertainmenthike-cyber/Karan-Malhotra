@@ -22,6 +22,8 @@ export function GazeSwitch({ labels }: { labels: [string, string] }) {
 
 export function Signs({ signs, title, link }: { signs: NonNullable<Home['signs']>; title?: string | null; link?: Home['signsLink'] }) {
   const [at, setAt] = useState(0)
+  const [moved, setMoved] = useState(false)
+  const pick = (i: number) => { if (i !== at) { setAt(i); setMoved(true) } }
   const now = signs[at] ?? signs[0]
   if (!now) return null
   return (
@@ -30,13 +32,13 @@ export function Signs({ signs, title, link }: { signs: NonNullable<Home['signs']
         {signs.map((s, i) => (
           <button key={s.id} type="button" className={`sg g${i} s-${s.colour}`} aria-pressed={i === at} data-in="board" data-i={i}
             style={{ '--x': `${s.x}%`, '--y': `${s.y}%`, '--w': `${s.w}%`, '--h': `${s.h}%`, '--f': `${s.size}cqw` } as React.CSSProperties}
-            onClick={() => setAt(i)} onFocus={() => setAt(i)} onPointerEnter={(e) => { if (e.pointerType === 'mouse') setAt(i) }}>
+            onClick={() => pick(i)} onFocus={() => pick(i)} onPointerEnter={(e) => { if (e.pointerType === 'mouse') pick(i) }}>
             <span className="sn d">{s.big}</span>{s.small && <span className="s2">{s.small}</span>}
           </button>
         ))}
       </div>
       <div className="nt"><h2 className="h2" data-in="title">{title}</h2>
-        <div className="np" aria-live="polite"><p className="d npn">{now.name}</p><p className="npr"><span>{now.role}</span><br /><span className="as w5">{now.when}</span></p><p className="npt">{now.what}</p></div>
+        <div className="np" aria-live="polite"><div key={at} className={moved ? 'swp' : undefined}><p className="d npn">{now.name}</p><p className="npr"><span>{now.role}</span><br /><span className="as w5">{now.when}</span></p><p className="npt">{now.what}</p></div></div>
         {link?.url && <a className="lk" href={link.url}>{link.label}</a>}
       </div>
       <noscript><ul className="wr nsl">{signs.map((s) => <li key={s.id}>{s.name}: {s.role}, {s.when}. {s.what}</li>)}</ul></noscript>
@@ -87,14 +89,15 @@ const found = (n: number) => `${n}${n === 1 ? ' result' : ' results'}`
 type Work = { key: string; type?: string; view: React.ReactNode }
 export function WorkList({ types, items, all }: { types: { slug: string; title: string }[]; items: Work[]; all: string }) {
   const [pick, setPick] = useState('')
+  const [used, setUsed] = useState(false)
   const ready = useReady()
   const count = items.filter((w) => !pick || w.type === pick).length
   return (<>
     <div role="group" aria-label="Filter the work" className="ch1" data-filter="" hidden={!ready}>
-      {[{ slug: '', title: all }, ...types].map((t) => <button key={t.slug} type="button" className="cp" aria-pressed={pick === t.slug} onClick={() => setPick(t.slug)}>{t.title}</button>)}
+      {[{ slug: '', title: all }, ...types].map((t) => <button key={t.slug} type="button" className="cp" aria-pressed={pick === t.slug} onClick={() => { setPick(t.slug); setUsed(true) }}>{t.title}</button>)}
     </div>
     <p className="vh" aria-live="polite">{pick ? found(count) : ''}</p>
-    <ul className="wl">{items.map((w) => <li key={w.key} data-in="up" hidden={Boolean(pick && w.type !== pick)}>{w.view}</li>)}</ul>
+    <ul className={`wl${used ? ' sw' : ''}`}>{items.map((w) => <li key={w.key} data-in="up" hidden={Boolean(pick && w.type !== pick)}>{w.view}</li>)}</ul>
   </>)
 }
 
@@ -123,7 +126,7 @@ export function PostList({ posts, topics, current = '', labels }: PostListProps)
       <form className="sr" role="search" action="/blog/" onSubmit={(e) => e.preventDefault()}><label htmlFor="q">{labels.search}</label><input ref={input} id="q" name="q" type="search" value={q} onChange={(e) => setQ(e.target.value)} /></form>
     </div>
     <p aria-live="polite" className="vh">{resting ? '' : found(count)}</p>
-    <div className="gr cr">{posts.map((p, i) => <div key={p.href} data-in="up" data-i={i % 3} hidden={!show(p, i)}><BlogCard card={p} /></div>)}</div>
+    <div className={`gr cr${resting ? '' : ' sw'}`}>{posts.map((p, i) => <div key={p.href} data-in="up" data-i={i % 3} hidden={!show(p, i)}><BlogCard card={p} /></div>)}</div>
     <div className="nof" hidden={count > 0 || (resting && posts.length > 0)}>
       <p className="d h3">{labels.emptyTitle}</p><p className="p">{labels.emptyText}</p>
       <a className="b" href="/blog/" onClick={(e) => { if (inPlace) { e.preventDefault(); setQ(''); setTopic(''); input.current?.focus() } }}>{labels.emptyButton}</a>
