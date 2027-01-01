@@ -44,7 +44,8 @@ export default async function Layout({ children }: { children: React.ReactNode }
             {Boolean(nav.footerFirst?.length) && <div className="fl">{nav.footerFirst!.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}</div>}
             <Socials items={site.socials} />
             <p className="cpy">© <Year made={Number(new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Asia/Kolkata' }).format(new Date()))} /> {site.name}. All rights reserved.</p>
-            <div className="fl lgl">{nav.footerLast?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}{counts && <CookieChoices />}{where && <span className="cty">{where}</span>}</div>
+            <div className="fl lgl">{nav.footerLast?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}{counts && <CookieChoices />}</div>
+            {where && <p className="d cty">{where}</p>}
           </div></footer>
           <PhoneBar label={nav.phoneButton?.label} url={nav.phoneButton?.url} />
         </div>
