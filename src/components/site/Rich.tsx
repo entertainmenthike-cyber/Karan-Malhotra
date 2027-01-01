@@ -16,7 +16,7 @@ export function Rich({ data }: { data: unknown }) {
     ...defaultConverters,
     heading: ({ node, nodesToJSX }) => {
       const Tag = node.tag
-      const id = Tag === 'h2' && found[n]?.text === plain(node as never) ? found[n++].id : undefined
+      const id = Tag === found[n]?.tag && found[n].text === plain(node as never) ? found[n++].id : undefined
       return <Tag id={id}>{nodesToJSX({ nodes: node.children })}</Tag>
     },
     list: ({ node, nodesToJSX }) => { const Tag = node.tag; return <Tag className="wp-block-list">{nodesToJSX({ nodes: node.children })}</Tag> },
@@ -34,7 +34,7 @@ export function Rich({ data }: { data: unknown }) {
         <tr key={i}>{r.children.map((c, j) => { const T = c.headerState ? 'th' : 'td'; return <T key={j} colSpan={c.colSpan && c.colSpan > 1 ? c.colSpan : undefined} rowSpan={c.rowSpan && c.rowSpan > 1 ? c.rowSpan : undefined} scope={c.headerState ? (c.headerState & 1 ? 'col' : 'row') : undefined}>{nodesToJSX({ nodes: c.children.length === 1 ? ((c.children[0] as { children?: never[] }).children ?? []) : c.children })}</T> })}</tr>
       )
       const head = isHead(rows[0])
-      return <figure className="wp-block-table"><table>{head && <thead>{row(rows[0], 0)}</thead>}<tbody>{rows.slice(head ? 1 : 0).map(row)}</tbody></table></figure>
+      return <figure className="wp-block-table" role="region" aria-label="Table" tabIndex={0}><table>{head && <thead>{row(rows[0], 0)}</thead>}<tbody>{rows.slice(head ? 1 : 0).map(row)}</tbody></table></figure>
     },
     upload: ({ node }) => {
       const m = node.value as Media

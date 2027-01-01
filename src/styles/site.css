@@ -53,6 +53,11 @@ a:hover { color:#F3F0DC }
 .bc { display:block;min-width:0;text-decoration:none }
 .bt { display:block;padding-top:16px }
 .bh { font-size:28px;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:6px;transition:text-decoration-color 240ms }
+.stp { display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:16px;line-height:1.4;font-weight:500;color:#B4C9BF }
+.stp>span { display:inline-flex;align-items:center;gap:7px;white-space:nowrap }
+.stp svg { flex:none }
+.stp.big { font-size:18px;color:#F3F0DC;gap:6px 26px;margin-top:10px }
+.fc .stp { margin-top:4px }
 .bg .bh { font-size:clamp(32px,3.6vw,52px) }
 .bg .bi img { aspect-ratio:1.42 }
 @media (hover:hover) {
@@ -86,6 +91,7 @@ a:hover { color:#F3F0DC }
   .cr .bt { padding:0 }
   .cr .bh { font-size:23px!important }
   .cr .bd2 { display:none!important }
+  .cr .stp { font-size:15px;margin-top:8px;gap:2px 14px }
   .sb { display:block;position:sticky;bottom:0;z-index:30;padding:10px 5% calc(10px + env(safe-area-inset-bottom));background:#0A1C17;border-top:2px solid #1B4436 }
   .sb .b { width:100% }
 }
@@ -242,7 +248,7 @@ a.cp[aria-current]:hover { color:#0A1C17 }
   .cns { left:8px;bottom:8px;max-width:calc(100vw - 16px) }
 }
 @media print {
-  .hd,.sb,.cns,.ctc,.ystrip,.rw { display:none!important }
+  .hd,.sb,.cns,.ctc,.ystrip,.rw,.tcb { display:none!important }
   body,.pg,section,.abd { background:#fff!important;color:#000!important }
   * { color:#000!important }
 }

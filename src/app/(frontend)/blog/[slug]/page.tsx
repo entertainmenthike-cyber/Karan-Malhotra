@@ -6,7 +6,7 @@ import { postCard } from '@/lib/cards'
 import { doc, getAll, getGlobal, getOne, getPublished } from '@/lib/data'
 import { forward } from '@/lib/forward'
 import { describe, graph, ids, metadata, shareImage } from '@/lib/seo'
-import { richText, words } from '@/lib/text'
+import { minutes, richText, words } from '@/lib/text'
 import { absolute } from '@/lib/url'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -31,7 +31,7 @@ export default async function BlogPost({ params }: Props) {
   const related = (picked.length ? picked : byTopic).slice(0, 3).map(postCard)
   const post = {
     '@type': 'BlogPosting', '@id': `${absolute(path)}#post`, headline: p.title, description: text.description, datePublished: p.publishedAt, dateModified: p.updatedAt,
-    author: { '@id': ids.karan }, publisher: { '@id': ids.karan }, image: shareImage(site, p.meta, p.cover).url, mainEntityOfPage: { '@id': `${absolute(path)}#page` }, articleSection: topic?.title, wordCount: words(p.body), inLanguage: 'en-IN',
+    author: { '@id': ids.karan }, publisher: { '@id': ids.karan }, image: shareImage(site, p.meta, p.cover).url, mainEntityOfPage: { '@id': `${absolute(path)}#page` }, articleSection: topic?.title, wordCount: words(p.body), timeRequired: `PT${minutes(p.body)}M`, inLanguage: 'en-IN',
   }
   return (<>
     <JsonLd data={graph(site, { path, crumbs: [['Blog', '/blog/'], [p.title, path]], extra: [post], ...text })} />

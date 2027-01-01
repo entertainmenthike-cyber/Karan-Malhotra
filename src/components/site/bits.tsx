@@ -77,12 +77,25 @@ export function Results({ items }: { items?: Result[] | null }) {
   )
 }
 
-export type Card = { href: string; title: string; dek?: string | null; tag?: string | null; pic: Pic }
+type Dated = { date?: string | null; day?: string; read?: number }
+const icon = { viewBox: '0 0 24 24', width: 18, height: 18, fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', 'aria-hidden': true } as const
+/** When it was posted and how long it takes to read. */
+export function Stamp({ date, day, read, className = '' }: Dated & { className?: string }) {
+  if (!day && !read) return null
+  return (
+    <span className={`stp ${className}`}>
+      {date && day && <span><svg {...icon}><path d="M4 6h16v14H4zM4 10.5h16M8 3.5v4M16 3.5v4" /></svg><time dateTime={date}>{day}</time></span>}
+      {Boolean(read) && <span><svg {...icon}><circle cx="12" cy="12" r="9" /><path d="M12 7v5.3l3.4 2" /></svg>{read} min read</span>}
+    </span>
+  )
+}
+
+export type Card = Dated & { href: string; title: string; dek?: string | null; tag?: string | null; pic: Pic }
 export function BlogCard({ card, className = '', motion }: { card: Card; className?: string; motion?: number }) {
   return (
     <a href={card.href} className={`bc h ${className}`} {...(motion === undefined ? {} : { 'data-in': 'up', 'data-i': motion })}>
       <span className="bi"><Picture pic={card.pic} /></span>
-      <span className="bt">{card.tag && <span className="cat">{card.tag}</span>}<span className="bh d">{card.title}</span>{card.dek && <span className="bd2">{card.dek}</span>}</span>
+      <span className="bt">{card.tag && <span className="cat">{card.tag}</span>}<span className="bh d">{card.title}</span>{card.dek && <span className="bd2">{card.dek}</span>}<Stamp date={card.date} day={card.day} read={card.read} /></span>
     </a>
   )
 }

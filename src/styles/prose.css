@@ -22,10 +22,16 @@
 .prose figcaption { font-size:17px;line-height:1.45;color:#B4C9BF;margin-top:10px }
 .prose .wp-block-gallery { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px }
 .prose .wp-block-gallery figure { margin:0 }
-.prose .wp-block-table { overflow-x:auto }
+/* A wide table slides sideways inside its frame, so the page itself never does. */
+.prose .wp-block-table { box-sizing:border-box;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;border:2px solid #2C5C4A;border-radius:3px;
+  background:linear-gradient(90deg,#0E2A21 30%,transparent) 0 0/36px 100% no-repeat local,linear-gradient(270deg,#0E2A21 30%,transparent) 100% 0/36px 100% no-repeat local,linear-gradient(90deg,rgba(0,0,0,.6),transparent) 0 0/14px 100% no-repeat scroll,linear-gradient(270deg,rgba(0,0,0,.6),transparent) 100% 0/14px 100% no-repeat scroll }
 .prose table { border-collapse:collapse;width:100% }
-.prose th,.prose td { text-align:left;vertical-align:top;padding:14px 18px 14px 0;font-size:18px;line-height:1.45;border-top:2px solid #2C5C4A }
-.prose thead th { border-top:0;font-weight:600;color:#F2B632 }
+.prose th,.prose td { text-align:left;vertical-align:top;min-width:124px;box-sizing:border-box;padding:14px 16px;font-size:18px;line-height:1.45;border-top:2px solid #2C5C4A;overflow-wrap:break-word }
+.prose th+*,.prose td+* { border-left:2px solid #2C5C4A }
+.prose th { font-weight:600 }
+.prose thead th { border-top:0;color:#F2B632 }
+.prose tbody:first-child tr:first-child>* { border-top:0 }
+@media (max-width:620px) { .prose th,.prose td { padding:12px 14px;font-size:17px;min-width:138px } }
 .prose hr { border:0;border-top:2px solid #2C5C4A;width:100%;margin:20px 0 }
 .prose pre { background:#0A1C17;padding:18px;overflow-x:auto;font-size:16px;line-height:1.5 }
 .prose video,.prose audio { width:100% }

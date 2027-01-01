@@ -11,7 +11,11 @@ export const paragraphs = (s?: string | null) => (s ?? '').split(/\n\s*\n/).map(
 
 const anchor = (s: string, i: number) =>
   `s-${i}-${s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+/, '').slice(0, 40).replace(/-+$/, '')}`
-export const headings = (r: unknown) =>
-  ((r as Rich)?.root.children ?? []).filter((n) => n.type === 'heading' && n.tag === 'h2').map((n, i) => ({ text: plain(n), id: anchor(plain(n), i + 1) }))
-export const day = (iso?: string | null) =>
-  iso ? new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' }).format(new Date(iso)) : ''
+/** The lines of the table of contents: the main headings, or the next size down when an article has none. */
+export const headings = (r: unknown) => {
+  const all = ((r as Rich)?.root.children ?? []).filter((n) => n.type === 'heading' && plain(n).trim())
+  const tag = ['h2', 'h3', 'h4'].find((t) => all.some((n) => n.tag === t))
+  return all.filter((n) => n.tag === tag).map((n, i) => ({ tag, text: plain(n), id: anchor(plain(n), i + 1) }))
+}
+export const day = (iso?: string | null, month: 'long' | 'short' = 'long') =>
+  iso ? new Intl.DateTimeFormat('en-GB', { day: 'numeric', month, year: 'numeric', timeZone: 'Asia/Kolkata' }).format(new Date(iso)) : ''
