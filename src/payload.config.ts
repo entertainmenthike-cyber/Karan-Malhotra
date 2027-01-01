@@ -29,7 +29,7 @@ const host = (name: string) => process.env[name] && `https://${process.env[name]
 const own = [siteUrl, vercelUrl, runningUrl(), host('VERCEL_URL'), host('VERCEL_BRANCH_URL'), host('VERCEL_PROJECT_PRODUCTION_URL')].filter((v): v is string => Boolean(v))
 
 const base: Record<string, string> = { posts: '/blog', projects: '/work', press: '/media', pages: '' }
-const place: Record<string, string> = { home: '/', about: '/about/', capabilities: '/capabilities/', 'work-page': '/work/', 'blog-page': '/blog/', 'media-page': '/media/', 'lab-page': '/lab/', 'contact-page': '/contact/' }
+const place: Record<string, string> = { home: '/', about: '/about/', capabilities: '/capabilities/', 'work-page': '/work/', 'blog-page': '/blog/', 'media-page': '/media/', 'lab-page': '/lab/', 'books-page': '/books/', 'contact-page': '/contact/' }
 
 export default buildConfig({
   secret,

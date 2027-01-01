@@ -84,6 +84,19 @@ export const LabPage = page('lab-page', 'Lab', '/lab/', [
   { label: 'Experiments', fields: [f.list('items', 'Experiments', 'Experiment', [f.text('kind', 'Kind'), f.text('title', 'Title', { required: true }), f.area('text', 'Text'), f.text('verdict', 'Verdict'), f.link('link', 'Link (optional)'), f.picture()], 'title')] },
   { label: 'End', fields: [strip] },
 ])
+export const BooksPage = page('books-page', 'Books', '/books/', [
+  { label: 'Top', fields: [f.text('title', 'Heading', { required: true }), f.area('text', 'Text under it')] },
+  { label: 'Books', fields: [f.list('shelves', 'Shelves', 'Shelf', [
+    f.text('title', 'Shelf name', { required: true }),
+    f.list('books', 'Books', 'Book', [
+      { type: 'row', fields: [f.text('title', 'Title', { required: true }), f.text('author', 'Author', { required: true })] },
+      f.area('note', 'Why I recommend it', 'One or two sentences. Leave empty to show only the book.', 2),
+      f.url('url', 'Link (optional)'),
+      { name: 'cover', label: 'Cover picture (optional)', type: 'upload', relationTo: 'media', admin: { description: 'Without one, the site draws a cover.' } },
+    ], 'title'),
+  ], 'title')] },
+  { label: 'End', fields: [strip] },
+])
 export const ContactPage = page('contact-page', 'Contact', '/contact/', [
   { label: 'Top', fields: [f.text('title', 'Heading', { required: true }), f.area('text', 'Text'), f.text('emailLead', 'Words before the email address')] },
   { label: 'What happens next', fields: [f.text('stepsTitle', 'Heading'), f.list('steps', 'Steps', 'Step', [f.text('title', 'Heading'), f.area('text', 'Text')], 'title')] },
@@ -95,6 +108,7 @@ export const Site = settings('site', 'Site details and search', [
     { label: 'Who', fields: [
       f.text('name', 'Name', { required: true }), f.text('jobTitle', 'Job title'), f.area('about', 'About, in two sentences', 'Used by search engines, AI assistants and as the default author note.'),
       { type: 'row', fields: [{ name: 'email', label: 'Public email', type: 'email', required: true }, f.text('city', 'City'), f.text('country', 'Country code', { maxLength: 2 })] },
+      f.text('place', 'Where you are, in the footer', { admin: { description: 'Such as Delhi, India, Asia, Earth. Leave empty to show the country.' } }),
       { type: 'row', fields: [f.text('languages', 'Languages', { hasMany: true, admin: { description: 'Codes, such as en, hi, pa.' } } as never), f.text('knowsAbout', 'Known for', { hasMany: true } as never)] },
       f.list('socials', 'Social profiles', 'Profile', [{ type: 'row', fields: [f.text('label', 'Name', { required: true, admin: { description: 'The icon is chosen from the link.' } }), f.url('url', 'Link', true)] }], 'label'),
     ] },
@@ -137,4 +151,4 @@ export const FormSettings = settings('form-settings', 'Contact form', [
   ] },
 ], 'Inbox')
 
-export const globals = [Home, About, Capabilities, WorkPage, BlogPage, MediaPage, LabPage, ContactPage, NotFoundPage, FormSettings, Site, Navigation]
+export const globals = [Home, About, Capabilities, WorkPage, BlogPage, MediaPage, LabPage, BooksPage, ContactPage, NotFoundPage, FormSettings, Site, Navigation]

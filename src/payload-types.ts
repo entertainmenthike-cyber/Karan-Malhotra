@@ -111,6 +111,7 @@ export interface Config {
     'blog-page': BlogPage;
     'media-page': MediaPage;
     'lab-page': LabPage;
+    'books-page': BooksPage;
     'contact-page': ContactPage;
     'not-found-page': NotFoundPage;
     'form-settings': FormSetting;
@@ -125,6 +126,7 @@ export interface Config {
     'blog-page': BlogPageSelect<false> | BlogPageSelect<true>;
     'media-page': MediaPageSelect<false> | MediaPageSelect<true>;
     'lab-page': LabPageSelect<false> | LabPageSelect<true>;
+    'books-page': BooksPageSelect<false> | BooksPageSelect<true>;
     'contact-page': ContactPageSelect<false> | ContactPageSelect<true>;
     'not-found-page': NotFoundPageSelect<false> | NotFoundPageSelect<true>;
     'form-settings': FormSettingsSelect<false> | FormSettingsSelect<true>;
@@ -705,6 +707,7 @@ export interface Page {
     };
     [k: string]: unknown;
   };
+  signed?: boolean | null;
   meta?: Seo;
   /**
    * Filled in for you. If you change it later, the old address forwards to the new one.
@@ -1197,6 +1200,7 @@ export interface PagesSelect<T extends boolean = true> {
   title?: T;
   note?: T;
   body?: T;
+  signed?: T;
   meta?: T | SeoSelect<T>;
   slug?: T;
   liveSlug?: T;
@@ -1921,6 +1925,54 @@ export interface LabPage {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "books-page".
+ */
+export interface BooksPage {
+  id: number;
+  title: string;
+  text?: string | null;
+  shelves?:
+    | {
+        title: string;
+        books?:
+          | {
+              title: string;
+              author: string;
+              /**
+               * One or two sentences. Leave empty to show only the book.
+               */
+              note?: string | null;
+              /**
+               * A page on this site, like /contact/, or a full https:// address.
+               */
+              url?: string | null;
+              /**
+               * Without one, the site draws a cover.
+               */
+              cover?: (number | null) | Media;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  strip?: {
+    title?: string | null;
+    button?: {
+      label?: string | null;
+      /**
+       * A page on this site, like /contact/, or a full https:// address.
+       */
+      url?: string | null;
+    };
+  };
+  meta?: Seo;
+  _status?: ('draft' | 'published') | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "contact-page".
  */
 export interface ContactPage {
@@ -2053,6 +2105,10 @@ export interface Site {
   email: string;
   city?: string | null;
   country?: string | null;
+  /**
+   * Such as Delhi, India, Asia, Earth. Leave empty to show the country.
+   */
+  place?: string | null;
   /**
    * Codes, such as en, hi, pa.
    */
@@ -2543,6 +2599,46 @@ export interface LabPageSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "books-page_select".
+ */
+export interface BooksPageSelect<T extends boolean = true> {
+  title?: T;
+  text?: T;
+  shelves?:
+    | T
+    | {
+        title?: T;
+        books?:
+          | T
+          | {
+              title?: T;
+              author?: T;
+              note?: T;
+              url?: T;
+              cover?: T;
+              id?: T;
+            };
+        id?: T;
+      };
+  strip?:
+    | T
+    | {
+        title?: T;
+        button?:
+          | T
+          | {
+              label?: T;
+              url?: T;
+            };
+      };
+  meta?: T | SeoSelect<T>;
+  _status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "contact-page_select".
  */
 export interface ContactPageSelect<T extends boolean = true> {
@@ -2644,6 +2740,7 @@ export interface SiteSelect<T extends boolean = true> {
   email?: T;
   city?: T;
   country?: T;
+  place?: T;
   languages?: T;
   knowsAbout?: T;
   socials?:

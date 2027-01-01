@@ -83,6 +83,10 @@ window.KMMotion = function (t) {
       crowd: function (t, e) {
         c(t, [{ transform: "translateY(38%)" }, { transform: "none" }], 1100, e);
       },
+      // The signature writes itself, from left to right.
+      sign: function (t, e) {
+        c(t, [{ clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0 0 0)" }], 1600, e + 150, "cubic-bezier(.45,.05,.35,1)");
+      },
       line: function (t, e) {
         c(t, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], 800, e);
       },

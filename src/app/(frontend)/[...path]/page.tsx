@@ -28,7 +28,8 @@ export default async function Plain({ params }: Props) {
   if (!p) { await forward(`/${path.map(decodeURIComponent).join('/')}/`); notFound() }
   const here = `/${p.slug}/`
   const parts = headings(p.body)
-  const text = <div data-read="" className="prose rd pr0"><Rich data={p.body} /></div>
+  const text = <div data-read="" className="prose rd pr0"><Rich data={p.body} />
+    {p.signed && <div className="sgn"><img src="/a/art/signature.svg" alt={`Signature of ${site.name}`} width="1046" height="388" loading="lazy" data-in="sign" /><p className="s17"><strong>{site.name}</strong><br /><span className="as">{site.place || site.city}</span></p></div>}</div>
   return (<>
     <JsonLd data={graph(site, { path: here, crumbs: [[p.title, here]], ...describe({ title: p.title, description: richText(p.body), seo: p.meta }, site) })} />
     {parts.length > 3 && <div className="pb" aria-hidden="true"><span data-bar="" /></div>}

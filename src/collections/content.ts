@@ -153,10 +153,10 @@ export const Pages: CollectionConfig = {
   versions: drafts,
   hooks: documentHooks(''),
   fields: [
-    { type: 'tabs', tabs: [{ label: 'Write', fields: [f.text('title', 'Title', { required: true }), f.text('note', 'Small line under the title'), { name: 'body', label: 'Text', type: 'richText', required: true }] }] },
+    { type: 'tabs', tabs: [{ label: 'Write', fields: [f.text('title', 'Title', { required: true }), f.text('note', 'Small line under the title'), { name: 'body', label: 'Text', type: 'richText', required: true }, { name: 'signed', label: 'Show my signature at the end', type: 'checkbox', defaultValue: false }] }] },
     { ...f.slug(), validate: (v: unknown) =>
       typeof v !== 'string' || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(v) ? 'Use small letters, numbers and dashes.'
-        : ['about', 'admin', 'api', 'a', 'blog', 'capabilities', 'contact', 'lab', 'media', 'next', 'work'].includes(v) ? 'That address is already used by the site.' : true } as Field,
+        : ['about', 'admin', 'api', 'a', 'blog', 'books', 'capabilities', 'contact', 'lab', 'media', 'next', 'work'].includes(v) ? 'That address is already used by the site.' : true } as Field,
     liveSlugField,
   ],
 }

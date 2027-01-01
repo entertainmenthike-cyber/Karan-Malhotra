@@ -19,6 +19,7 @@ export const revalidate = 1800
 export default async function Layout({ children }: { children: React.ReactNode }) {
   const [site, nav, form, draft] = await Promise.all([getGlobal('site'), getGlobal('navigation'), getGlobal('form-settings'), draftMode()])
   const country = site.country && /^[A-Z]{2}$/i.test(site.country) ? new Intl.DisplayNames('en', { type: 'region' }).of(site.country.toUpperCase()) : null
+  const where = site.place || country
   const counts = !draft.isEnabled && Boolean(site.ga4 || site.clarity)
   return (
     <html lang="en-IN">
@@ -32,7 +33,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
         {site.googleVerification && <meta name="google-site-verification" content={site.googleVerification} />}
         {site.bingVerification && <meta name="msvalidate.01" content={site.bingVerification} />}
         <script dangerouslySetInnerHTML={{ __html: "addEventListener('pagereveal',function(e){if(e.viewTransition)window.kmCame=1})" }} />
-        <script defer src="/a/js/motion.min.js?v=2" />
+        <script defer src="/a/js/motion.min.js?v=3" />
       </head>
       <body>
         <a className="skip" href="#main">Skip to the page</a>
@@ -43,7 +44,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
             {Boolean(nav.footerFirst?.length) && <div className="fl">{nav.footerFirst!.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}</div>}
             <Socials items={site.socials} />
             <p className="cpy">© <Year made={Number(new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Asia/Kolkata' }).format(new Date()))} /> {site.name}. All rights reserved.</p>
-            <div className="fl lgl">{nav.footerLast?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}{counts && <CookieChoices />}{country && <span className="cty">{country}</span>}</div>
+            <div className="fl lgl">{nav.footerLast?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}{counts && <CookieChoices />}{where && <span className="cty">{where}</span>}</div>
           </div></footer>
           <PhoneBar label={nav.phoneButton?.label} url={nav.phoneButton?.url} />
         </div>
