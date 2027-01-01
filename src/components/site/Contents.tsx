@@ -20,7 +20,7 @@ export function Contents({ items }: { items: Item[] }) {
       frame = 0
       const line = innerHeight * 0.3
       setAt(heads.filter((h) => h.getBoundingClientRect().top <= line).pop()?.id ?? '')
-      setPast(Boolean(body && body.getBoundingClientRect().bottom < innerHeight * 0.4))
+      setPast(Boolean(body && body.getBoundingClientRect().bottom < innerHeight * 0.85))
     }
     const soon = () => { frame ||= requestAnimationFrame(look) }
     look()

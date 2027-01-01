@@ -1,12 +1,14 @@
+import '@/styles/pages/article.css'
 import '@/styles/pages/plain.css'
 import '@/styles/prose.css'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/site/bits'
+import { Contents } from '@/components/site/Contents'
 import { Rich } from '@/components/site/Rich'
 import { getGlobal, getOne, getPublished } from '@/lib/data'
 import { forward } from '@/lib/forward'
 import { describe, graph, metadata } from '@/lib/seo'
-import { richText } from '@/lib/text'
+import { headings, richText } from '@/lib/text'
 
 /** Plain pages, forwarded addresses, and everything that does not exist. */
 type Props = { params: Promise<{ path: string[] }> }
@@ -25,9 +27,11 @@ export default async function Plain({ params }: Props) {
   const [p, site] = await Promise.all([find(path), getGlobal('site')])
   if (!p) { await forward(`/${path.map(decodeURIComponent).join('/')}/`); notFound() }
   const here = `/${p.slug}/`
+  const parts = headings(p.body)
+  const text = <div data-read="" className="prose rd pr0"><Rich data={p.body} /></div>
   return (<>
     <JsonLd data={graph(site, { path: here, crumbs: [[p.title, here]], ...describe({ title: p.title, description: richText(p.body), seo: p.meta }, site) })} />
     <section className="bb pgs"><div className="wr"><h1 className="h1" style={{ '--s': 'clamp(46px,6.6vw,96px)' } as React.CSSProperties} data-load="title" data-wait="180">{p.title}</h1>
-      {p.note && <p className="as s18 mt20">{p.note}</p>}<div className="prose rd pr0"><Rich data={p.body} /></div></div></section>
+      {p.note && <p className="as s18 mt20">{p.note}</p>}{parts.length > 3 ? <div className="al alp"><Contents items={parts} />{text}</div> : text}</div></section>
   </>)
 }

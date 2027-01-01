@@ -7,6 +7,7 @@ import { BlogCard, H2, Mark, Picture, Stamp, Strip, type Card } from './bits'
 import { Contents } from './Contents'
 import { CopyLink } from './interactive'
 import { Rich } from './Rich'
+import { Brand } from './Social'
 
 type Pic = React.ComponentProps<typeof Picture>['pic']
 type Props = {
@@ -30,7 +31,7 @@ export function Article({ site, path, crumbs, title, dek, date, cover, body, sou
       <div className="bb abd"><div className="wr al">
         {toc.length > 0 ? <Contents items={toc} /> : <span />}
         <div data-read="" className="rd prose"><Rich data={body} />
-          <div className="shr"><CopyLink /><a className="lk h" href={`https://www.linkedin.com/sharing/share-offsite/?url=${link}`} rel="noopener" data-ev="share">Share on LinkedIn</a><a className="lk h" href={`https://wa.me/?text=${encodeURIComponent(title)}%20${link}`} rel="noopener" data-ev="share">WhatsApp</a></div>
+          <div className="shr"><CopyLink /><a className="lk h" href={`https://www.linkedin.com/sharing/share-offsite/?url=${link}`} rel="noopener" data-ev="share"><Brand name="linkedin" size={20} />Share on LinkedIn</a><a className="lk h" href={`https://wa.me/?text=${encodeURIComponent(title)}%20${link}`} rel="noopener" data-ev="share"><Brand name="whatsapp" size={20} />WhatsApp</a></div>
           {note && <aside className="au" aria-label="About the writer"><div className="fx0n"><Mark size={64} /></div><p className="p s18">{note}</p></aside>}
         </div></div></div>
     </article>

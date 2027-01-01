@@ -8,6 +8,8 @@ import { Header } from '@/components/site/Header'
 import { LivePreview } from '@/components/site/LivePreview'
 import { Motion } from '@/components/site/Motion'
 import { PhoneBar } from '@/components/site/PhoneBar'
+import { Socials } from '@/components/site/Social'
+import { Year } from '@/components/site/Year'
 import { getGlobal } from '@/lib/data'
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#0A1C17', colorScheme: 'dark' }
@@ -16,6 +18,7 @@ export const revalidate = 1800
 
 export default async function Layout({ children }: { children: React.ReactNode }) {
   const [site, nav, form, draft] = await Promise.all([getGlobal('site'), getGlobal('navigation'), getGlobal('form-settings'), draftMode()])
+  const country = site.country && /^[A-Z]{2}$/i.test(site.country) ? new Intl.DisplayNames('en', { type: 'region' }).of(site.country.toUpperCase()) : null
   return (
     <html lang="en-IN">
       <head>
@@ -34,16 +37,16 @@ export default async function Layout({ children }: { children: React.ReactNode }
         <div className="pg">
           <Header nav={nav} site={{ name: site.name, socials: site.socials }} />
           <main id="main" tabIndex={-1}>{children}</main>
-          <footer className="ft0"><div className="wr"><div className="ff"><a href="/" className="d fn">{site.name}</a>
-            <div className="fl">
-              {nav.footerFirst?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}
-              {site.socials?.map((l) => <a key={l.id} className="fa" href={l.url} rel="me noopener" data-ev="social">{l.label}</a>)}
-              {nav.footerLast?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}
-            </div></div></div></footer>
+          <footer className="ft0"><div className="wr ftc"><a href="/" className="d fn">{site.name}</a>
+            {Boolean(nav.footerFirst?.length) && <div className="fl">{nav.footerFirst!.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}</div>}
+            <Socials items={site.socials} />
+            <p className="cpy">© <Year made={Number(new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Asia/Kolkata' }).format(new Date()))} /> {site.name}. All rights reserved.</p>
+            <div className="fl lgl">{nav.footerLast?.map((l) => <a key={l.id} className="fa" href={l.url}>{l.label}</a>)}{country && <span className="cty">{country}</span>}</div>
+          </div></footer>
           <PhoneBar label={nav.phoneButton?.label} url={nav.phoneButton?.url} />
         </div>
         {!draft.isEnabled && <Motion />}
-        {draft.isEnabled ? <LivePreview /> : (site.ga4 || site.clarity) ? <Counting ga4={site.ga4} clarity={site.clarity} privacy={form.privacy?.url || '/privacy/'} /> : null}
+        {draft.isEnabled ? <LivePreview /> : (site.ga4 || site.clarity) ? <Counting ga4={site.ga4} clarity={site.clarity} privacy={form.privacy?.url || '/privacy-policy/'} /> : null}
       </body>
     </html>
   )

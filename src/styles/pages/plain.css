@@ -1,3 +1,5 @@
 .pr { margin-top:56px;display:flex;flex-direction:column;gap:40px;max-width:720px }
 .pgs { padding:96px 0 var(--sp) }
+.alp { padding-top:56px }
+.alp .pr0 { margin-top:0;min-width:0 }
 .pr0 { margin-top:56px;max-width:720px;display:flex;flex-direction:column;gap:18px }

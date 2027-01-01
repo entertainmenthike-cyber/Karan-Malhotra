@@ -252,7 +252,6 @@ export interface Media {
    * One plain sentence. Read aloud by screen readers and used by image search.
    */
   alt: string;
-  _objectKey?: string | null;
   updatedAt: string;
   createdAt: string;
   url?: string | null;
@@ -1110,7 +1109,6 @@ export interface ProjectsSelect<T extends boolean = true> {
  */
 export interface MediaSelect<T extends boolean = true> {
   alt?: T;
-  _objectKey?: T;
   updatedAt?: T;
   createdAt?: T;
   url?: T;
@@ -2062,6 +2060,9 @@ export interface Site {
   knowsAbout?: string[] | null;
   socials?:
     | {
+        /**
+         * The icon is chosen from the link.
+         */
         label: string;
         /**
          * A page on this site, like /contact/, or a full https:// address.

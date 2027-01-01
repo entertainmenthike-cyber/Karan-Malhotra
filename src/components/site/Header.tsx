@@ -3,6 +3,7 @@ import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import type { Navigation, Site } from '@/payload-types'
 import { Mark } from './bits'
+import { Socials } from './Social'
 
 export function Header({ nav, site }: { nav: Navigation; site: Pick<Site, 'name' | 'socials'> }) {
   const [open, setOpen] = useState(false)
@@ -35,7 +36,7 @@ export function Header({ nav, site }: { nav: Navigation; site: Pick<Site, 'name'
         {[...(nav.main ?? []), ...(nav.extra ?? [])].map((l) => <a key={l.id} className="mv d" href={l.url} aria-current={here(l.url)}>{l.label}</a>)}
         <div className="mob">
           {nav.phoneButton?.url && <a className="b full" href={nav.phoneButton.url} data-ev="cta">{nav.phoneButton.label}</a>}
-          <div className="fl">{site.socials?.map((s) => <a key={s.id} className="fa" href={s.url} rel="me noopener" data-ev="social">{s.label}</a>)}</div>
+          <Socials items={site.socials} />
         </div>
       </nav>
     </header>

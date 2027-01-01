@@ -1,0 +1,5019 @@
+[
+ {
+  "slug": "privacy-policy",
+  "title": "Privacy Policy",
+  "note": "Last updated 1 January 2027.",
+  "body": {
+   "root": {
+    "format": "",
+    "indent": 0,
+    "version": 1,
+    "direction": "ltr",
+    "type": "root",
+    "children": [
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "This policy explains what this website learns about you, why, who handles it and what you can ask me to do about it. “I”, “me” and “my” mean Karan Malhotra, New Delhi, India. “You” means anyone who visits this website, writes to me or hires me.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "The short version: I collect only what you send me and the little the website needs to run. I do not sell it or share it for advertising.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "What I collect and why",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "table",
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "What",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "When",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Why",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Your name, email address and message",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "You send a contact form or write to me",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "To read your message and reply",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Topic, budget and timing",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Only if you choose to add them",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "To give you a useful answer",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "The page you wrote from, and the website or campaign link that brought you here",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "You send a contact form",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "To learn which pages and links help people find me",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "A scrambled code made from your internet address",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "You send a contact form",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "To stop spam and repeat sending. The form does not save the address itself",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Technical records, such as your internet address, browser type, the page asked for and the time",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Any visit",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "The hosting company needs them to deliver pages, fix faults and block attacks",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Contact, billing and project details",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "You hire me",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "To do the work, send invoices and keep the accounts the law asks for",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Please do not send passwords, bank or card details, identity numbers or health information through the form. I do not need them there.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "My grounds for using it",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I use your information because you gave it to me for a clear purpose, such as getting a reply, or because you agreed to it. I also use it to carry out work we have agreed, to keep the website safe, and to meet legal duties such as tax records.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "If you are somewhere whose law asks for a named legal basis, such as the European Union or the United Kingdom, these are consent, contract, legitimate interests and legal obligation.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Giving me your details is your choice. Without a name, an email address and a message, I cannot reply.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Cookies and what your browser remembers",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "This website sets no cookies for ordinary visitors. It can keep two small notes in your own browser:",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "table",
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Note",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "What it holds",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "How long",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "km_src",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "The address of the website that first sent you here. I receive it only if you send a form",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Until you clear this site’s data",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "km_ok",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Your answer, if the site ever asks to count your visit",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Until you clear this site’s data",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Cookies are used for the private dashboard, where I sign in to manage the website. Visitors never need it.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "You can remove these notes at any time by clearing this site’s data in your browser settings.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Counting visits",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Visit counting is off today. If I turn it on, the website will ask you first, and will name the tool, which would be Google Analytics, Microsoft Clarity or both. Nothing from them loads unless you say yes.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "If your browser sends a Do Not Track or Global Privacy Control signal, the website treats it as a no and does not ask. To change a yes to a no, clear this site’s data in your browser. Saying no changes nothing about what you can read here.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Videos, sharing and other websites",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Some articles may include a YouTube video. Its still picture loads from YouTube when you reach it, so YouTube can see your internet address. The video itself loads only when you press play, and Google’s privacy policy then applies.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Links to LinkedIn, Instagram, YouTube, WhatsApp and other websites take you to services I do not run. They learn nothing from the link until you open it. Please read their own policies.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Who handles it for me",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I read the enquiries myself. These companies store or carry information so the website can work:",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "table",
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Company",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "What it does",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Where",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Vercel",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Hosts the website, runs the contact form and keeps short technical records",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Singapore for the contact form. Pages are delivered from servers near you",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Neon",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Stores the website’s database, including enquiries",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Singapore",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Email companies",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Carry messages between us, and alerts to me if I turn them on",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Depends on the company, and on yours",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I may also share information with my accountant or legal adviser where needed, or with a court, regulator or authority when the law requires it. If someone ever takes over this website, your information would stay under this policy.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Information that leaves India",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "As the table shows, some information is stored or handled outside India. I use established companies that protect it under their own contracts and security rules, and I follow any limits Indian law places on sending information abroad.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "How long I keep it",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "list",
+      "listType": "bullet",
+      "tag": "ul",
+      "start": 1,
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 1,
+        "children": [
+         {
+          "type": "text",
+          "text": "Enquiries that do not become work:",
+          "format": 1,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         },
+         {
+          "type": "text",
+          "text": " up to 24 months after our last message, then I delete them.",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 2,
+        "children": [
+         {
+          "type": "text",
+          "text": "Work we do together:",
+          "format": 1,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         },
+         {
+          "type": "text",
+          "text": " for as long as the work lasts, and then for as long as tax, accounting and limitation laws require.",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 3,
+        "children": [
+         {
+          "type": "text",
+          "text": "Technical records:",
+          "format": 1,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         },
+         {
+          "type": "text",
+          "text": " a short time, set by the hosting company.",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Ask me and I will delete your information sooner, unless the law says I must keep it. Backup copies clear a short time after that.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "How I protect it",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "The website uses an encrypted connection (HTTPS). Enquiries sit in a private database behind a login, accounts lock after repeated wrong passwords, and the form limits repeat sending.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "No website can promise perfect security. If a breach affects your information, I will tell you and the authorities as the law requires, and explain what happened and what you can do.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Your rights",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "You can ask me to:",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "list",
+      "listType": "bullet",
+      "tag": "ul",
+      "start": 1,
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 1,
+        "children": [
+         {
+          "type": "text",
+          "text": "tell you what information I hold about you and who has handled it",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 2,
+        "children": [
+         {
+          "type": "text",
+          "text": "correct, complete or update it",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 3,
+        "children": [
+         {
+          "type": "text",
+          "text": "delete it",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 4,
+        "children": [
+         {
+          "type": "text",
+          "text": "stop using it, by taking back your consent",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 5,
+        "children": [
+         {
+          "type": "text",
+          "text": "accept a person you name to use these rights for you if you die or cannot act",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Depending on where you live, you may also be able to object, limit how I use it, or ask for a copy to take elsewhere.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Write to ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "mailto:info@karanmalhotra.in",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "info@karanmalhotra.in",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ". It is free. I may ask you to confirm who you are, usually by replying from the same email address. Taking back consent does not undo what was done before.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Children",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "This website is for adults and businesses. I do not knowingly collect information from anyone under 18. If you think a child has written to me, tell me and I will delete it.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Decisions made by software",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "No software decides anything important about you here. The contact form does refuse messages automatically when one sender, or everyone together, sends too many in an hour. If that stops you, write to me by email.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Questions and complaints",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I handle privacy questions and complaints myself. Write to Karan Malhotra at ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "mailto:info@karanmalhotra.in",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "info@karanmalhotra.in",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " with “Privacy” in the subject line. I will acknowledge your message within 48 hours and aim to settle it within 30 days.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "If we cannot settle it, you can complain to the Data Protection Board of India where the law allows, or to the data protection authority where you live.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Changes to this policy",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I update this page when the website or the law changes, including as India’s Digital Personal Data Protection Act, 2023 and its Rules come fully into force. The date at the top shows the latest version. If a change matters to information I already hold about you, I will tell you by email where I can.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "See also the ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "/terms-of-service/",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "Terms of Service",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " and the ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "/refund-policy/",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "Refund Policy",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ".",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "meta": {
+   "description": "What this website collects, why, who handles it, how long it is kept, and how to see, correct or delete your information."
+  }
+ },
+ {
+  "slug": "terms-of-service",
+  "title": "Terms of Service",
+  "note": "Last updated 1 January 2027.",
+  "body": {
+   "root": {
+    "format": "",
+    "indent": 0,
+    "version": 1,
+    "direction": "ltr",
+    "type": "root",
+    "children": [
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "These terms cover your use of this website and, unless we agree something else in writing, any work I do for you. “I”, “me” and “my” mean Karan Malhotra, New Delhi, India. “You” means the person using this website or hiring me. If you act for a business, you confirm that you may agree for it.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "By using this website you accept these terms. If you do not agree with them, please do not use it.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Using this website",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "You are welcome to read, link to and share these pages. Search engines and AI tools may read the public pages too. Please do not:",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "list",
+      "listType": "bullet",
+      "tag": "ul",
+      "start": 1,
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 1,
+        "children": [
+         {
+          "type": "text",
+          "text": "break the law or another person’s rights",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 2,
+        "children": [
+         {
+          "type": "text",
+          "text": "try to get into the dashboard, other people’s information or any private part of the site",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 3,
+        "children": [
+         {
+          "type": "text",
+          "text": "overload, scan or attack the website, or send spam or harmful files",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 4,
+        "children": [
+         {
+          "type": "text",
+          "text": "pretend to be someone else, or send information you know is false",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 5,
+        "children": [
+         {
+          "type": "text",
+          "text": "copy whole pages or pictures and present them as your own",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "If you find a security problem, please tell me privately by email and give me fair time to fix it.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "What the articles are, and are not",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Articles and case studies share general information and my own views. They are not legal, financial, tax or other professional advice for your situation. I try to keep them correct and current, but things change, so please check before you rely on them.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Results are not promised",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Figures in case studies describe what happened for one business at one time. Yours may differ. Search engines, maps, social platforms and AI tools make their own decisions and change without notice, so I cannot promise a ranking, a mention, a number of visitors or an amount of revenue.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "How work begins",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Sending a form or asking for a price does not create a contract. Work begins when we both agree in writing, and email counts. That agreement should say what I will do, the price, the dates and anything you need to provide.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "If that agreement and these terms say different things, the agreement wins. Changes to the work, including extra rounds or new requests, are agreed in writing first and may change the price and the dates.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "What I need from you",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "list",
+      "listType": "bullet",
+      "tag": "ul",
+      "start": 1,
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 1,
+        "children": [
+         {
+          "type": "text",
+          "text": "information, approvals and access, given on time",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 2,
+        "children": [
+         {
+          "type": "text",
+          "text": "material you have the right to use, such as photos, logos and reviews",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 3,
+        "children": [
+         {
+          "type": "text",
+          "text": "facts about your business that are true, including prices, offers and claims",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 4,
+        "children": [
+         {
+          "type": "text",
+          "text": "a final check before anything is published in your name",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Dates move if these arrive late. You stay responsible for your own business, its accounts and its compliance with the law.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Prices and payment",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Prices are in Indian rupees unless we agree otherwise. Taxes are added where the law requires them, and the invoice shows them. This website takes no payments. Please pay only as shown on an invoice from me, and check with me by email if payment details ever seem to change.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Advertising budgets, software, domains, photography and other outside costs are separate unless our agreement includes them. If an invoice is late, I may pause work after reminding you in writing.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Cancelling and refunds",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Either of us can end work in writing. What is then owed or returned is explained in the ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "/refund-policy/",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "Refund Policy",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ".",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Who owns what",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "The words, pictures, design and code of this website belong to me or to the people who licensed them to me. You may quote a short part with a clear link back. Anything more needs my permission.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "For paid work, the final pieces made for you become yours once you have paid for them in full. I keep my earlier material, methods, drafts and ideas you did not choose. Fonts, stock images and software stay under their owners’ licences. Your own material always stays yours, and you allow me to use it to do the work.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I may mention finished work as an example unless you ask me not to. I will not publish your private figures without your permission.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Keeping things private",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "We each keep the other’s private business information confidential and use it only for the work, unless it is already public or the law requires it to be shared. How I handle personal information is explained in the ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "/privacy-policy/",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "Privacy Policy",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": ".",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Other websites and services",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "This website links to services I do not run, and some work depends on platforms such as Google, Instagram or YouTube. I am not responsible for their content, rules, faults or decisions.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "If the website stops working",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I work to keep the website available and correct, but I offer it as it is. It may be changed, paused or closed at any time, and I cannot promise it will always be free of errors or interruptions.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Limits on responsibility",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I am responsible for doing agreed work with reasonable care and skill. As far as the law allows, I am not responsible for lost profit, lost data, lost opportunities or other indirect loss.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "As far as the law allows, the most I would owe you in total for a claim about paid work is what you paid me for that work in the six months before the problem began.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Nothing here limits responsibility for fraud, for deliberate wrongdoing, or for anything else the law does not allow to be limited. If you are a consumer, your rights under the Consumer Protection Act, 2019 stay in full.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "If someone makes a claim against me because of material you gave me, or because you broke the law or these terms, you agree to cover the reasonable cost of that claim, to the extent you caused it.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Events outside our control",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Neither of us is at fault for a delay caused by something we could not reasonably prevent, such as a natural disaster, a wide internet failure, a strike or a government order. The affected person should tell the other soon and restart when possible. This does not remove the duty to pay for work already done.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Complaints and disputes",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Tell me first. Write to Karan Malhotra at ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "mailto:info@karanmalhotra.in",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "info@karanmalhotra.in",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " with “Complaint” in the subject line. I will acknowledge it within 48 hours and aim to settle it within 30 days.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Indian law applies to these terms. If we cannot settle a dispute ourselves, the courts at New Delhi will decide it. If you are a consumer, you can still go to any consumer commission or court that the law lets you use.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "The remaining details",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "list",
+      "listType": "bullet",
+      "tag": "ul",
+      "start": 1,
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 1,
+        "children": [
+         {
+          "type": "text",
+          "text": "If one part of these terms cannot be enforced, the rest still applies.",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 2,
+        "children": [
+         {
+          "type": "text",
+          "text": "If I do not act on a breach straight away, I can still act on it later.",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 3,
+        "children": [
+         {
+          "type": "text",
+          "text": "You may not pass our agreement to someone else without my written consent.",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 4,
+        "children": [
+         {
+          "type": "text",
+          "text": "Agreements made by email or other electronic means are valid, as the Information Technology Act, 2000 recognises.",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Changes to these terms",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I may update this page, and the date at the top shows the latest version. New terms apply from that date. Work already agreed keeps the terms it started with unless we both accept the change.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "meta": {
+   "description": "The terms for using this website and hiring Karan Malhotra: agreements, payment, ownership, responsibility and disputes."
+  }
+ },
+ {
+  "slug": "refund-policy",
+  "title": "Refund Policy",
+  "note": "Last updated 1 January 2027.",
+  "body": {
+   "root": {
+    "format": "",
+    "indent": 0,
+    "version": 1,
+    "direction": "ltr",
+    "type": "root",
+    "children": [
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "This policy explains when you get money back for work you hire me to do. “I”, “me” and “my” mean Karan Malhotra, New Delhi, India. It applies unless our written agreement for your work says something different.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Reading this website and sending an enquiry cost nothing. The website sells no products and takes no payments, so this policy is about services paid for by invoice.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "The short version",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "table",
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "What happened",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 1,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "What you get back",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "You cancel before I start",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Everything you paid, less outside costs already spent with your approval",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "You cancel after I start",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "The part you paid for work not yet done",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "I cannot deliver what we agreed",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "Everything you paid for the part I did not deliver",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "You paid twice, or too much",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "The full extra amount",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "tablerow",
+        "children": [
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "The work was finished as agreed",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "type": "tablecell",
+          "headerState": 0,
+          "colSpan": 1,
+          "rowSpan": 1,
+          "backgroundColor": null,
+          "children": [
+           {
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "direction": "ltr",
+            "type": "paragraph",
+            "textFormat": 0,
+            "textStyle": "",
+            "children": [
+             {
+              "type": "text",
+              "text": "No refund, but tell me if something is wrong",
+              "format": 0,
+              "detail": 0,
+              "mode": "normal",
+              "style": "",
+              "version": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Before work starts",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Tell me in writing and I will refund what you paid. I can keep only outside costs you had already approved and that I cannot get back, such as a domain or a booking. I will show you what they were.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "After work starts",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "You can stop at any time by writing to me. I will list what has been done up to that day and charge for that part, using the prices in our agreement. If you have paid more than that, I return the difference. If you have paid less, the balance is due.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "You receive the finished pieces you have paid for.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Monthly work",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Either of us can end monthly work with 15 days’ written notice. You pay up to the last day of the notice. If you have paid for days after that, I return that part.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "If something is wrong with the work",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Write to me within 14 days of receiving it and say what does not match our agreement. I will first correct it at no extra cost. If I cannot correct it in a reasonable time, I will refund the part that was not delivered as agreed.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "What is not refunded",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "list",
+      "listType": "bullet",
+      "tag": "ul",
+      "start": 1,
+      "children": [
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 1,
+        "children": [
+         {
+          "type": "text",
+          "text": "finished work that matches our agreement",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 2,
+        "children": [
+         {
+          "type": "text",
+          "text": "money paid to others for you, such as advertising budgets, software, domains, printing or photography, once it is spent",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 3,
+        "children": [
+         {
+          "type": "text",
+          "text": "a change of mind about a design or text you had approved",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "direction": "ltr",
+        "type": "listitem",
+        "value": 4,
+        "children": [
+         {
+          "type": "text",
+          "text": "results that differ from what you hoped for, because search engines, platforms and customers decide those, not me",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "None of this applies where the law gives you a right to a refund.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "How to ask",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Write to ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "mailto:info@karanmalhotra.in",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "info@karanmalhotra.in",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " with “Refund” in the subject line. Add your name, the invoice number, what happened and what you would like. I will acknowledge it within 48 hours and give you an answer with reasons within 10 working days.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "When the money arrives",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Once I agree to a refund, I send it within 10 working days to the account or method you paid from. Your bank may take a few more days. If that method no longer works, we will agree another one in writing. I add no fee for refunds, and taxes are adjusted as the law requires.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "If we disagree",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "Ask me to look at it again, and add anything I may have missed. I aim to settle every complaint within 30 days. The ",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       },
+       {
+        "format": "",
+        "indent": 0,
+        "version": 3,
+        "direction": "ltr",
+        "type": "link",
+        "fields": {
+         "linkType": "custom",
+         "url": "/terms-of-service/",
+         "newTab": false
+        },
+        "children": [
+         {
+          "type": "text",
+          "text": "Terms of Service",
+          "format": 0,
+          "detail": 0,
+          "mode": "normal",
+          "style": "",
+          "version": 1
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "text": " explain what happens after that.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "If you are a consumer, nothing here takes away your rights under the Consumer Protection Act, 2019. You can also contact the National Consumer Helpline on 1915.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "heading",
+      "tag": "h2",
+      "children": [
+       {
+        "type": "text",
+        "text": "Changes to this policy",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     },
+     {
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "direction": "ltr",
+      "type": "paragraph",
+      "textFormat": 0,
+      "textStyle": "",
+      "children": [
+       {
+        "type": "text",
+        "text": "I may update this page, and the date at the top shows the latest version. The policy in place when we agreed the work is the one that applies to it.",
+        "format": 0,
+        "detail": 0,
+        "mode": "normal",
+        "style": "",
+        "version": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "meta": {
+   "description": "When you get money back for paid work, how to ask for a refund, and how soon it is paid."
+  }
+ }
+]

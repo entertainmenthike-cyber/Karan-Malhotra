@@ -1,11 +1,12 @@
 import { commitTransaction, createLocalReq, getPayload, initTransaction, killTransaction, type GlobalSlug } from 'payload'
 import config from '@payload-config'
 import content from './content.json'
+import pages from './policies.json'
 
 /** Fills an empty site once: the first admin and the original pages. Never touches a site that already has content. */
 const payload = await getPayload({ config })
 const req = await createLocalReq({ context: { seeding: true } }, payload)
-const { site, cats, workTypes, posts, projects, press, pages, ...globals } = content
+const { site, cats, workTypes, posts, projects, press, ...globals } = content
 const published = { _status: 'published' as const }
 
 const { totalDocs: people } = await payload.count({ collection: 'users' })

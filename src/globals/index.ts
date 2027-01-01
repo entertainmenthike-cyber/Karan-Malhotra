@@ -96,7 +96,7 @@ export const Site = settings('site', 'Site details and search', [
       f.text('name', 'Name', { required: true }), f.text('jobTitle', 'Job title'), f.area('about', 'About, in two sentences', 'Used by search engines, AI assistants and as the default author note.'),
       { type: 'row', fields: [{ name: 'email', label: 'Public email', type: 'email', required: true }, f.text('city', 'City'), f.text('country', 'Country code', { maxLength: 2 })] },
       { type: 'row', fields: [f.text('languages', 'Languages', { hasMany: true, admin: { description: 'Codes, such as en, hi, pa.' } } as never), f.text('knowsAbout', 'Known for', { hasMany: true } as never)] },
-      f.list('socials', 'Social profiles', 'Profile', [{ type: 'row', fields: [f.text('label', 'Name', { required: true }), f.url('url', 'Link', true)] }], 'label'),
+      f.list('socials', 'Social profiles', 'Profile', [{ type: 'row', fields: [f.text('label', 'Name', { required: true, admin: { description: 'The icon is chosen from the link.' } }), f.url('url', 'Link', true)] }], 'label'),
     ] },
     { label: 'Search engines', fields: [
       { name: 'indexing', label: 'Let search engines list this site', type: 'checkbox', defaultValue: true, admin: { description: 'Only ever applies on the real domain. Test addresses are always kept out of search.' } },
