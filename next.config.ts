@@ -1,7 +1,7 @@
 import { withPayload } from '@payloadcms/next/withPayload'
 import type { NextConfig } from 'next'
 
-const site = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://karanmalhotra.in')
+const site = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.karanmalhotra.in')
 const dev = process.env.NODE_ENV !== 'production'
 const csp = (o: Record<string, string>) => Object.entries(o).map(([k, v]) => `${k} ${v}`.trim()).join('; ')
 const shared = { 'default-src': "'self'", 'style-src': "'self' 'unsafe-inline'", 'font-src': "'self' data:", 'media-src': "'self'", 'frame-ancestors': "'self'", 'base-uri': "'self'", 'form-action': "'self'", 'object-src': "'none'" }
@@ -43,8 +43,8 @@ const config: NextConfig = {
     ...['/api/((?!media/file/).*)', '/next/:path*'].map((source) => ({ source, headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] })),
     { source: '/a/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }] },
     { source: '/a/fonts/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
-    // Test addresses, such as *.vercel.app, never reach search results. The real domain does.
-    { source: '/:path*', missing: [{ type: 'host', value: site.host }], headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
+    // The live site is open to every search engine and AI crawler. Test copies of it, one per deployment, are not.
+    { source: '/:path*', missing: [site.host, 'karanmalhotra.vercel.app'].map((value) => ({ type: 'host' as const, value })), headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
   ],
 }
 

@@ -31,7 +31,8 @@ export async function metadata(input: Input): Promise<Metadata> {
   return {
     metadataBase: new URL(siteUrl),
     title, description,
-    alternates: { canonical: absolute(input.path), types: { 'application/rss+xml': [{ url: absolute('/feed.xml'), title: `${site.name}, blog` }] } },
+    // The home page writes its own tag, because Next drops the last slash from that one address.
+    alternates: { ...(input.path === '/' ? {} : { canonical: absolute(input.path) }), types: { 'application/rss+xml': [{ url: absolute('/feed.xml'), title: `${site.name}, blog` }] } },
     robots: hidden ? { index: false, follow: true } : { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     openGraph: {
       siteName: site.name, locale: 'en_IN', title, description, url: absolute(input.path), images: [image],

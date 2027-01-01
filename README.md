@@ -32,4 +32,5 @@ For email alerts and password resets, add `RESEND_API_KEY` and `EMAIL_FROM`.
 
 After editing a collection or global: `npm run generate`, then `npm run migrate:create`, and commit both.
 
-Search engines are only let in on the address in `NEXT_PUBLIC_SITE_URL` (default `https://karanmalhotra.in`).
+The final address is `NEXT_PUBLIC_SITE_URL` (default `https://www.karanmalhotra.in`). Canonical links, the sitemap, the feed and structured data all use it.
+Search engines and AI crawlers may read every public page. The dashboard, the API and preview links are closed to them, and so are test deployments.

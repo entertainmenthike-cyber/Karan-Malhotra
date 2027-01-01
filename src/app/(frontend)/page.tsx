@@ -6,6 +6,7 @@ import { GazeSwitch, Offers, Signs } from '@/components/site/interactive'
 import { postCard } from '@/lib/cards'
 import { doc, getAll, getGlobal } from '@/lib/data'
 import { describe, graph, metadata } from '@/lib/seo'
+import { absolute } from '@/lib/url'
 
 export async function generateMetadata() {
   const [home, site] = await Promise.all([getGlobal('home'), getGlobal('site')])
@@ -24,6 +25,7 @@ export default async function HomePage() {
   const chosen = (home.blogPosts ?? []).map((p) => doc<Post>(p)).filter((p): p is Post => p !== null && posts.some((x) => x.id === p.id))
   const [first, ...others] = (chosen.length ? chosen : posts).slice(0, 3).map(postCard)
   return (<>
+    <link rel="canonical" href={absolute('/')} />
     <JsonLd data={graph(site, { path: '/', ...describe({ title: site.name, description: hero.text, seo: home.meta }, site) })} />
     <section className="hero" aria-label="Introduction">
       <Layer art="h_back" data-depth="-6" /><Layer art="h_train" data-drive="38%" data-ms="3400" data-wait="500" /><Layer art="h_phone" phone />

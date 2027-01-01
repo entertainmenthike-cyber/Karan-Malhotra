@@ -15,7 +15,7 @@ import { Users } from './collections/Users'
 import { editor } from './fields/editor'
 import { globals } from './globals'
 import { refreshAfterChange, refreshAfterDelete } from './hooks/revalidate'
-import { absolute, isSafeHref, runningUrl, siteUrl } from './lib/url'
+import { absolute, isSafeHref, runningUrl, siteUrl, vercelUrl } from './lib/url'
 
 const dirname = path.dirname(fileURLToPath(import.meta.url))
 const production = process.env.NODE_ENV === 'production'
@@ -26,7 +26,7 @@ const migrating = process.argv.some((a) => a.startsWith('migrate'))
 const connectionString = (migrating && (process.env.DATABASE_URL_UNPOOLED || process.env.POSTGRES_URL_NON_POOLING)) || process.env.DATABASE_URL || process.env.POSTGRES_URL
 const host = (name: string) => process.env[name] && `https://${process.env[name]}`
 // Only these addresses may use a signed-in session.
-const own = [siteUrl, runningUrl(), host('VERCEL_URL'), host('VERCEL_BRANCH_URL'), host('VERCEL_PROJECT_PRODUCTION_URL')].filter((v): v is string => Boolean(v))
+const own = [siteUrl, vercelUrl, runningUrl(), host('VERCEL_URL'), host('VERCEL_BRANCH_URL'), host('VERCEL_PROJECT_PRODUCTION_URL')].filter((v): v is string => Boolean(v))
 
 const base: Record<string, string> = { posts: '/blog', projects: '/work', press: '/media', pages: '' }
 const place: Record<string, string> = { home: '/', about: '/about/', capabilities: '/capabilities/', 'work-page': '/work/', 'blog-page': '/blog/', 'media-page': '/media/', 'lab-page': '/lab/', 'contact-page': '/contact/' }
