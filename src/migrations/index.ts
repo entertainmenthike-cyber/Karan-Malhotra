@@ -1,5 +1,6 @@
 import * as migration_20261230_192701_initial from './20261230_192701_initial';
 import * as migration_20270101_170000_policies from './20270101_170000_policies';
+import * as migration_20270101_190000_privacy_title from './20270101_190000_privacy_title';
 
 export const migrations = [
   {
@@ -11,5 +12,10 @@ export const migrations = [
     up: migration_20270101_170000_policies.up,
     down: migration_20270101_170000_policies.down,
     name: '20270101_170000_policies'
+  },
+  {
+    up: migration_20270101_190000_privacy_title.up,
+    down: migration_20270101_190000_privacy_title.down,
+    name: '20270101_190000_privacy_title'
   },
 ];
