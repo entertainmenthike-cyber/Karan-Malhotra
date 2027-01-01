@@ -13,7 +13,7 @@ export default async function Lab() {
   const [page, site] = await Promise.all([getGlobal('lab-page'), getGlobal('site')])
   return (<>
     <JsonLd data={graph(site, { path: '/lab/', type: 'CollectionPage', crumbs: [[page.title, '/lab/']], ...describe({ title: page.title, description: page.text, seo: page.meta }, site) })} />
-    <section className="lb"><div className="ls" aria-hidden="true"><img src="/a/art/lab_sky.svg" alt="" /><img src="/a/art/record.svg" alt="" className="rc" data-spin="" /><img src="/a/art/lab_front.svg" alt="" /></div><span className="bm" data-beam="" aria-hidden="true" />
+    <section className="lb"><div className="ls" aria-hidden="true"><img src="/a/art/lab_sky.svg" alt="" width="1440" height="720" /><img src="/a/art/record.svg" alt="" width="410" height="410" className="rc" data-spin="" /><img src="/a/art/lab_front.svg" alt="" width="1440" height="720" /></div><span className="bm" data-beam="" aria-hidden="true" />
       <div className="wr"><div className="lt lt1"><h1 className="h1" style={s('clamp(72px,11vw,164px)')} data-load="title" data-wait="180">{page.title}</h1><p className="p lead0" data-load="up" data-wait="420">{page.text}</p><Go link={page.button} /></div></div></section>
     <section className="gg sp"><div className="wr"><ul className="les">
       {page.items?.map((x, i) => <li key={x.id} data-in="up" className={`le${i % 2 ? ' fl2' : ''}`}><div className="bi" data-in="lights" data-i="3"><Picture pic={x.image} /></div>

@@ -25,7 +25,7 @@ export default async function Books() {
       <section key={s.id ?? n} className={`${n % 2 ? 'nn' : 'bb'} sp`}><div className="wr"><H2 mb={56}>{s.title}</H2>
         <ul className="bkl">{s.books!.map((b, i) => {
           const cover = doc<Media>(b.cover)
-          const book = <span className={`bk k${i % 4}`}><span className="bkc">{cover?.url ? <img src={cover.sizes?.small?.url ?? cover.url} alt="" loading="lazy" /> : <span className="bkd" aria-hidden="true"><span className="d">{b.title}</span><span>{b.author}</span></span>}</span></span>
+          const book = <span className={`bk k${i % 4}`}><span className="bkc">{cover?.url ? <img src={cover.sizes?.small?.url ?? cover.url} alt="" width="232" height="348" loading="lazy" /> : <span className="bkd" aria-hidden="true"><span className="d">{b.title}</span><span>{b.author}</span></span>}</span></span>
           return <li key={b.id ?? i} data-in="up" data-i={i}>{book}<div className="bkw"><h3 className="h3">{b.url ? <a href={b.url} rel="noopener" data-ev="outbound">{b.title}</a> : b.title}</h3><p className="as s18">{b.author}</p>{b.note && <p className="s18">{b.note}</p>}</div></li>
         })}</ul></div></section>
     ))}

@@ -28,7 +28,7 @@ export function Signs({ signs, title, link }: { signs: NonNullable<Home['signs']
   if (!now) return null
   return (
     <section className="nm" aria-label="Where I have worked">
-      <div className="nw"><img src="/a/art/names.svg" alt="" className="nb" loading="lazy" />
+      <div className="nw"><img src="/a/art/names.svg" alt="" width="900" height="860" className="nb" loading="lazy" />
         {signs.map((s, i) => (
           <button key={s.id} type="button" className={`sg g${i} s-${s.colour}`} aria-pressed={i === at} data-in="board" data-i={i}
             style={{ '--x': `${s.x}%`, '--y': `${s.y}%`, '--w': `${s.w}%`, '--h': `${s.h}%`, '--f': `${s.size}cqw` } as React.CSSProperties}

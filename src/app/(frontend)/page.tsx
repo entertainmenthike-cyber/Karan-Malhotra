@@ -15,8 +15,8 @@ export async function generateMetadata() {
 
 const BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='
 /** A piece of the street. Only the screen size that shows it downloads it. */
-const Layer = ({ art, phone, className = '', ...rest }: { art: string; phone?: boolean; className?: string } & Record<`data-${string}`, string>) => (
-  <picture><source media={phone ? '(max-width: 760px)' : '(min-width: 761px)'} srcSet={`/a/art/${art}.svg`} /><img src={BLANK} alt="" className={`ly ${phone ? 'ph' : 'wd'} ${className}`} {...rest} /></picture>
+const Layer = ({ art, phone, first, className = '', ...rest }: { art: string; phone?: boolean; first?: boolean; className?: string } & Record<`data-${string}`, string>) => (
+  <picture><source media={phone ? '(max-width: 760px)' : '(min-width: 761px)'} srcSet={`/a/art/${art}.svg`} /><img src={BLANK} alt="" className={`ly ${phone ? 'ph' : 'wd'} ${className}`} width={phone ? 390 : 1440} height={phone ? 772 : 800} fetchPriority={first ? 'high' : undefined} {...rest} /></picture>
 )
 
 export default async function HomePage() {
@@ -28,7 +28,7 @@ export default async function HomePage() {
     <link rel="canonical" href={absolute('/')} />
     <JsonLd data={graph(site, { path: '/', ...describe({ title: site.name, description: hero.text, seo: home.meta }, site) })} />
     <section className="hero" aria-label="Introduction">
-      <Layer art="h_back" data-depth="-6" /><Layer art="h_train" data-drive="38%" data-ms="3400" data-wait="500" /><Layer art="h_phone" phone />
+      <Layer art="h_back" first data-depth="-6" /><Layer art="h_train" data-drive="38%" data-ms="3400" data-wait="500" /><Layer art="h_phone" phone first />
       <div className="pv"><div className="bd on" data-lit="">
         {[12, 34, 88].map((l) => <span key={l} className="hl0" style={{ left: `${l}%` }} aria-hidden="true" />)}
         <img src="/a/art/director.svg" alt={hero.pictureAlt ?? ''} className="di" data-peek="" width="104" height="190" />
@@ -42,7 +42,7 @@ export default async function HomePage() {
         <GazeSwitch labels={[hero.sceneLabel || 'The scene', hero.lookLabel || 'Where they look']} /></>}
       <span className="bm" data-beam="" aria-hidden="true" />
     </section>
-    <section className="rs"><img src="/a/art/dusk.svg" alt="" className="dsk" loading="lazy" /><div className="wr rel">
+    <section className="rs"><img src="/a/art/dusk.svg" alt="" width="1440" height="360" className="dsk" loading="lazy" /><div className="wr rel">
       <H2 className="h" s="clamp(42px,6.05vw,88px)">{home.claim}</H2>{home.claimText && <div className="iv"><p className="p lead" data-in="up" data-i="2">{home.claimText}</p></div>}
       <Results items={home.results} /></div></section>
     {Boolean(home.signs?.length) && <Signs signs={home.signs!} title={home.signsTitle} link={home.signsLink} />}
@@ -55,7 +55,7 @@ export default async function HomePage() {
       <div className="bhd"><div><H2>{home.blogTitle}</H2><p className="p mt14">{home.blogText}</p></div><Go link={home.blogButton} /></div>
       <div className="hb"><BlogCard card={first} className="bg" motion={0} />{others.length > 0 && <div className="hs cr">{others.map((c, i) => <BlogCard key={c.href} card={c} motion={i + 1} />)}</div>}</div>
       <div className="oh"><Go link={home.blogButton} className="b full" /></div></div></section>}
-    {home.labTitle && <section className="lb"><div className="ls" aria-hidden="true"><img src="/a/art/lab_sky.svg" alt="" loading="lazy" /><img src="/a/art/record.svg" alt="" loading="lazy" className="rc" data-spin="" /><img src="/a/art/lab_front.svg" alt="" loading="lazy" /></div>
+    {home.labTitle && <section className="lb"><div className="ls" aria-hidden="true"><img src="/a/art/lab_sky.svg" alt="" width="1440" height="720" loading="lazy" /><img src="/a/art/record.svg" alt="" width="410" height="410" loading="lazy" className="rc" data-spin="" /><img src="/a/art/lab_front.svg" alt="" width="1440" height="720" loading="lazy" /></div>
       <div className="wr"><div className="lt"><H2>{home.labTitle}</H2><p className="p" data-in="up" data-i="1">{home.labText}</p><div data-in="up" data-i="2"><Go link={home.labLink} className="lk" ev="" /></div></div></div></section>}
     <ContactBoard page="/" />
   </>)

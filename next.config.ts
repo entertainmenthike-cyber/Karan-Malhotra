@@ -41,11 +41,18 @@ const config: NextConfig = {
     { source: '/admin/:path*', headers: [{ key: 'Content-Security-Policy', value: admin }, { key: 'X-Robots-Tag', value: 'noindex, nofollow' }, { key: 'Referrer-Policy', value: 'same-origin' }] },
     // Pictures uploaded in the dashboard may appear in image search. Nothing else under /api/ may.
     ...['/api/((?!media/file/).*)', '/next/:path*'].map((source) => ({ source, headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] })),
-    { source: '/a/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }] },
+    // Kept for half a year. When a file here changes, give it a new name, or a new ?v= where it is used.
+    { source: '/a/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=15552000' }] },
     { source: '/a/fonts/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
     // The live site is open to every search engine and AI crawler. Test copies of it, one per deployment, are not.
     { source: '/:path*', missing: [site.host, 'karanmalhotra.vercel.app'].map((value) => ({ type: 'host' as const, value })), headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
   ],
 }
 
-export default withPayload(config, { devBundleServerPackages: false })
+const built = withPayload(config, { devBundleServerPackages: false })
+
+export default {
+  ...built,
+  // Payload asks Chrome for its dark mode setting on every page, and Chrome then loads the page twice. Only the dashboard needs it.
+  headers: async () => (await built.headers!()).map((rule) => (rule.headers.some((h) => h.key === 'Critical-CH') ? { ...rule, source: '/admin/:path*' } : rule)),
+} satisfies NextConfig
